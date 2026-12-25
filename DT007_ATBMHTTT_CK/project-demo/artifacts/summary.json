@@ -1,0 +1,428 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.17"
+  },
+  "error_analysis": [
+    {
+      "expected_faults": [
+        "CHAIN-001"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "broken_chain.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "chain"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "TIME-002"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "expired.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "validity"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "PROF-004"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "leaf_is_ca.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "basic_constraints"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "PROF-001-strict-only"
+      ],
+      "expected_verdict": "PASS",
+      "extra_classes": [],
+      "fixture": "long_validity.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "validity_profile"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "PROF-002"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "missing_san.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "hostname"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "CHAIN-003"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "non_ca_child.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "chain"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "TIME-001"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "not_yet_valid.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "validity"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "CHAIN-004"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "pathlen_violation.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "chain"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "ALG-002"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "rsa_1024.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "key_size"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "HOST-001"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [],
+      "fixture": "wrong_hostname.pem",
+      "got_rules": [],
+      "got_verdict": "PASS",
+      "missing_classes": [
+        "hostname"
+      ],
+      "root_cause": "parse-only: không có rule policy/chain/hostname",
+      "variant": "B0"
+    },
+    {
+      "expected_faults": [
+        "PROF-004"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [
+        "chain"
+      ],
+      "fixture": "leaf_is_ca.pem",
+      "got_rules": [
+        "PROF-004",
+        "CHAIN-001"
+      ],
+      "got_verdict": "FAIL",
+      "missing_classes": [],
+      "root_cause": "leaf self-signed CA sinh thêm CHAIN-001 ngoài PROF-004",
+      "variant": "V1"
+    },
+    {
+      "expected_faults": [
+        "PROF-004"
+      ],
+      "expected_verdict": "FAIL",
+      "extra_classes": [
+        "chain"
+      ],
+      "fixture": "leaf_is_ca.pem",
+      "got_rules": [
+        "PROF-004",
+        "CHAIN-001"
+      ],
+      "got_verdict": "FAIL",
+      "missing_classes": [],
+      "root_cause": "leaf self-signed CA sinh thêm CHAIN-001 ngoài PROF-004",
+      "variant": "V2"
+    },
+    {
+      "expected_faults": [
+        "PROF-001-strict-only"
+      ],
+      "expected_verdict": "PASS",
+      "extra_classes": [],
+      "fixture": "long_validity.pem",
+      "got_rules": [
+        "PROF-001"
+      ],
+      "got_verdict": "PASS",
+      "missing_classes": [],
+      "root_cause": "PROF-001 là MEDIUM warning, cố tình không lật verdict",
+      "variant": "V2"
+    }
+  ],
+  "error_cases": [],
+  "fixture_count": 12,
+  "generated_at": "2026-12-07T07:49:33Z",
+  "labels_sha256": "84fa39c95c47cf7f2b5a7fc59abe0946a2c4524b955d6fabf6ef0638e4d57827",
+  "metrics": {
+    "B0": {
+      "balanced_accuracy": 0.55,
+      "cv_runtime": 0.9209,
+      "fn": 9,
+      "fnr": 0.9,
+      "fp": 0,
+      "fpr": 0.0,
+      "max_runtime_ms": 0.759,
+      "mean_runtime_ms": 0.125,
+      "median_runtime_ms": 0.103,
+      "min_runtime_ms": 0.015,
+      "n": 12,
+      "p95_runtime_ms": 0.164,
+      "per_class": {
+        "basic_constraints": {
+          "coverage": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "n": 1,
+          "tp": 0
+        },
+        "chain": {
+          "coverage": 0.0,
+          "fn": 3,
+          "fp": 0,
+          "n": 3,
+          "tp": 0
+        },
+        "hostname": {
+          "coverage": 0.0,
+          "fn": 2,
+          "fp": 0,
+          "n": 2,
+          "tp": 0
+        },
+        "key_size": {
+          "coverage": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "n": 1,
+          "tp": 0
+        },
+        "malformed": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 1,
+          "tp": 1
+        },
+        "validity": {
+          "coverage": 0.0,
+          "fn": 2,
+          "fp": 0,
+          "n": 2,
+          "tp": 0
+        },
+        "validity_profile": {
+          "coverage": 0.0,
+          "fn": 1,
+          "fp": 0,
+          "n": 1,
+          "tp": 0
+        }
+      },
+      "precision": 1.0,
+      "recall": 0.1,
+      "sd_runtime_ms": 0.115,
+      "tn": 2,
+      "total_findings": 1,
+      "tp": 1
+    },
+    "V1": {
+      "balanced_accuracy": 1.0,
+      "cv_runtime": 0.6841,
+      "fn": 0,
+      "fnr": 0.0,
+      "fp": 0,
+      "fpr": 0.0,
+      "max_runtime_ms": 3.087,
+      "mean_runtime_ms": 0.703,
+      "median_runtime_ms": 0.627,
+      "min_runtime_ms": 0.196,
+      "n": 12,
+      "p95_runtime_ms": 0.962,
+      "per_class": {
+        "basic_constraints": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 1,
+          "tp": 1
+        },
+        "chain": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 1,
+          "n": 3,
+          "tp": 3
+        },
+        "hostname": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 2,
+          "tp": 2
+        },
+        "key_size": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 1,
+          "tp": 1
+        },
+        "malformed": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 1,
+          "tp": 1
+        },
+        "validity": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 2,
+          "tp": 2
+        }
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "sd_runtime_ms": 0.481,
+      "tn": 2,
+      "total_findings": 11,
+      "tp": 10
+    },
+    "V2": {
+      "balanced_accuracy": 1.0,
+      "cv_runtime": 0.2364,
+      "fn": 0,
+      "fnr": 0.0,
+      "fp": 0,
+      "fpr": 0.0,
+      "max_runtime_ms": 0.778,
+      "mean_runtime_ms": 0.572,
+      "median_runtime_ms": 0.601,
+      "min_runtime_ms": 0.181,
+      "n": 12,
+      "p95_runtime_ms": 0.695,
+      "per_class": {
+        "basic_constraints": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 1,
+          "tp": 1
+        },
+        "chain": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 1,
+          "n": 3,
+          "tp": 3
+        },
+        "hostname": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 2,
+          "tp": 2
+        },
+        "key_size": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 1,
+          "tp": 1
+        },
+        "malformed": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 1,
+          "tp": 1
+        },
+        "validity": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 2,
+          "tp": 2
+        },
+        "validity_profile": {
+          "coverage": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "n": 1,
+          "tp": 1
+        }
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "sd_runtime_ms": 0.135,
+      "tn": 2,
+      "total_findings": 12,
+      "tp": 10
+    }
+  },
+  "policy_sha256": {
+    "baseline": "236ecf41acac5ab4d09aab27a0f903f4fff2377b2ba826d600a8699c0d6d9322",
+    "strict": "dac7db93bcb9e43c25e34126e1e45bfb7f9a8cb3a584f8e8759c5e5ac82ee279"
+  },
+  "runs": 3,
+  "seed": "20261206",
+  "verification_time": "2026-12-06T00:00:00Z"
+}

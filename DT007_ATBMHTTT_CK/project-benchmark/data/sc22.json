@@ -1,0 +1,10 @@
+{
+  "id": "SC022v2",
+  "url": "https://cabforum.org/2019/09/10/ballot-sc022v2-reduce-certificate-lifetimes/",
+  "published": "2019-09-10",
+  "source": "CA/Browser Forum · Results · Voting by Certificate Issuers / Certificate Consumers",
+  "issuers": {"yes": 11, "no": 20, "abstain": 2, "total": 33},
+  "consumers": {"yes": 7, "no": 0, "abstain": 0, "total": 7},
+  "quorum_min": 10,
+  "note": "Dữ liệu tổng hợp chép từ phần kết quả chính thức. Phiếu trắng tham gia kiểm tra túc số, không tính vào mẫu số thuận/chống."
+}

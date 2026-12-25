@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>DT007 · Đối chiếu WebPKI và benchmark</title>
+<style>
+:root{--ink:#132e3b;--muted:#506774;--deep:#102f3d;--teal:#006f65;--mint:#e4f5ee;--light:#f4f7f8;--line:#d9e3e7;--blue:#52759d;--orange:#a85212;--warm:#fff2df;--red:#a93737}
+*{box-sizing:border-box}
+body{margin:0;background:var(--light);color:var(--ink);font:15px/1.55 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--deep);color:#fff}
+.wrap{margin:auto;width:min(1180px,92%)}
+.top,.brand,.actions,.row,.tabs,.controls,.split,.legend{display:flex;align-items:center;gap:12px}
+.top,.split{justify-content:space-between}
+.top{padding:17px 0}.brand{font-size:17px;font-weight:650;letter-spacing:.1px}
+.brand svg{width:38px;height:38px}.brand b{letter-spacing:1px}.brand i{width:1px;height:19px;background:#56717d;margin:0 2px}.tag{letter-spacing:1.6px;font-weight:700;text-transform:uppercase;color:var(--teal);font-size:11.5px}
+header .tag{color:#b5d6d5;font-size:10px;letter-spacing:1.3px;margin-right:7px}
+button,select,input{font:inherit;color:inherit}button,select{background:#fff;border-radius:7px;border:1px solid #c8d7df;font-size:14px;cursor:pointer;padding:9px 14px;font-weight:600}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px}button:hover,select:hover{background:#edf5f6;border-color:#8aa4ae}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #eca62b;outline-offset:2px}
+header button{font-size:13px;color:white;border-color:#65808a;background:transparent;padding:8px 13px}
+header button:hover{background:#244e5d}button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+nav{background:white;border-bottom:1px solid var(--line)}.tabs{gap:26px;overflow-x:auto;scrollbar-width:thin}
+.tabs button{padding:15px 0 13px;white-space:nowrap;border:0;color:var(--muted);border-bottom:3px solid transparent;border-radius:0;font-size:14.5px;background:none}
+.tabs button[aria-current=page],.tabs button:hover{color:var(--teal);border-color:var(--teal)}
+main{padding:28px 0 24px}h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,3vw,35px);line-height:1.22;letter-spacing:-1px;font-weight:700}
+h2{font-size:20px;line-height:1.35;letter-spacing:-.35px}h3{font-size:16px;line-height:1.45}
+p{overflow-wrap:anywhere}p+p{margin-top:9px}p.sub{color:var(--muted);margin:7px 0 0;max-width:960px}
+a,.link{color:var(--teal);font-weight:600;text-underline-offset:3px}.link{padding:0;border:0;background:transparent;font-size:14px}.link:hover{background:none;text-decoration:underline}
+.intro{margin:0 0 23px}.intro>.tag{margin-bottom:8px}
+.cards,.grid,.three,.dual{display:grid;gap:16px;margin-bottom:18px;align-items:stretch}
+.cards{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:1.25fr 1fr}.three{grid-template-columns:repeat(3,1fr)}.dual{grid-template-columns:1fr 1fr}
+.card,.panel{background:white;border:1px solid var(--line);border-radius:12px;min-width:0}
+.card{padding:18px 20px}.card .value{font-size:32px;letter-spacing:-1.1px;line-height:1.28;font-weight:700;margin:8px 0 4px;color:var(--ink)}.card .label{color:var(--muted);font-size:14px;font-weight:600}
+.card.em{background:#0a605c;color:#fff;border-color:#0a605c}.card.em :is(.label,.value,.small){color:#fff}.card.em .small{color:#c6eee4}
+.panel{padding:22px 24px}.panel+.panel, .mt{margin-top:18px}.grid>.panel,.dual>.panel,.three>.panel{margin:0}
+.small,small{font-size:13px;color:var(--muted);line-height:1.55}
+.pill{display:inline-flex;font-weight:600;font-size:12px;line-height:1.55;border-radius:5px;padding:3px 9px;color:var(--teal);background:var(--mint);white-space:nowrap}
+.pill.warn{color:var(--orange);background:var(--warm)}.pill.grey{color:var(--muted);background:#eef3f5}
+.sectionline{height:1px;background:var(--line);margin:19px 0}
+.note{border-left:3px solid var(--teal);padding:12px 16px;background:#eaf5f2;color:#214c4b;border-radius:0 7px 7px 0;font-size:14px;line-height:1.55}
+.note.warn{background:var(--warm);border-color:#c1691b;color:#774016}
+.legend{flex-wrap:wrap;gap:18px;font-size:13px;color:var(--muted);margin:12px 0}.legend span,.controls label{display:inline-flex;gap:7px;align-items:center}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--blue)}
+.barline{display:grid;grid-template-columns:69px 1fr 89px;align-items:center;gap:12px;margin:10px 0;font-size:14px}
+.barline b{text-align:right}.track{background:#eef3f5;overflow:hidden;border-radius:4px;height:15px}.strip{height:100%;border-radius:4px;background:var(--blue)}
+.fill{background:var(--teal)}.rust{background:#c87528}.labelrow{display:flex;justify-content:space-between;font-weight:600;margin-top:18px;gap:8px;font-size:15px}
+.green{color:var(--teal)}.orange{color:var(--orange)}.red{color:var(--red)}
+.insight{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.insight:last-child{border:0;padding-bottom:2px}
+.insight .num{background:#e9f3f4;color:#216063;border-radius:7px;font-size:13px;text-align:center;line-height:29px;height:29px;font-weight:700}
+.insight p{margin:4px 0 5px;color:var(--muted);font-size:14px}
+.scroll{max-width:100%;overflow:auto;margin-top:15px}table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}
+th{background:#edf3f5;font-size:12.5px;font-weight:650;color:#3b5564}td,th{padding:11px 12px;vertical-align:top;line-height:1.5;border-bottom:1px solid #e3ebee}
+tr:last-child td{border:0}td:first-child{font-weight:600}tr:hover td{background:#f7fafb}
+.numtable td:not(:first-child),.numtable th:not(:first-child){text-align:right;white-space:nowrap}
+.keyrow{background:#eaf7f3}strong{font-weight:650}code,pre{font-family:Consolas,"Liberation Mono",monospace;font-size:13px;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;background:var(--deep);color:#e0f7ee;border-radius:8px;padding:16px;margin:13px 0}
+details{margin-top:14px}summary{cursor:pointer;color:var(--teal);font-weight:600}details[open] summary{margin-bottom:10px}
+.controls{flex-wrap:wrap;gap:12px 18px;margin:16px 0}.controls label{font-size:14px;font-weight:600}
+input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}input[type=range]{accent-color:var(--teal);width:min(45vw,270px)}
+button.primary{border-color:var(--teal);background:var(--teal);color:white}button.primary:hover{background:#005950}button:disabled{cursor:wait;opacity:.65}
+.timeline{display:grid;grid-template-columns:repeat(24,1fr);gap:6px;min-width:680px;padding:6px 3px 0}
+.timeline button{padding:0 0 5px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:212px;font-size:13px;border:1px solid transparent;min-width:0}
+.timeline button[aria-pressed=true]{background:#f0f7f8;border-color:#7296a4}
+.timeline button i{width:75%;border-radius:4px 4px 0 0;display:block}
+.timeline button small{font-size:12px;font-weight:400}
+.year{grid-column:span 12;text-align:center;background:#edf3f5;padding:5px;font-size:13px;font-weight:bold}
+#monthDetail{margin-top:15px;min-height:75px}.nowrap{white-space:nowrap}.grid .split,.panel>.split,.controls,.actions{flex-wrap:wrap}
+footer{color:var(--muted);font-size:12.5px;margin:6px auto 22px;border-top:1px solid var(--line);padding:16px 0 24px}
+[hidden]{display:none!important}
+@media(max-width:930px){.cards,.grid,.dual,.three{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.top .tag{display:none}.tabs{gap:20px}.panel{padding:19px}.card{padding:15px}.three .card:last-child{grid-column:1/-1}}
+@media(max-width:670px){.wrap{width:93%}.brand{gap:7px;font-size:15px}.brand svg{width:29px}.brand i,.brand .brandname{display:none}.actions{gap:6px}.actions button{padding:7px 9px}.top{padding:12px 0}.tabs{gap:19px}.tabs button{font-size:14px;padding:12px 0 10px}.card .value{font-size:26px}.card .label{font-size:13px}.cards,.grid,.dual,.three{gap:10px;margin-bottom:12px}.dual,.three{grid-template-columns:1fr}.card{padding:13px}.card .small{font-size:12px}.panel{padding:16px}.barline{grid-template-columns:49px 1fr 75px;font-size:13px;gap:8px}.intro{margin-bottom:18px}main{padding:21px 0}h2{font-size:18px}.split{gap:9px;flex-wrap:wrap}td,th{padding:9px}.wide{min-width:690px}p.sub{font-size:14px}.labelrow{font-size:14px}.controls label{flex-wrap:wrap}.controls select{max-width:100%}footer{font-size:12px}}
+@media print{body{background:white;font-size:11pt}header,nav,.controls,button:not(.month),.link,footer{display:none!important}.wrap{width:100%}.scroll{overflow:visible}.cards{grid-template-columns:repeat(2,1fr)}.dual,.grid,.three{display:block}.grid>.panel,.dual>.panel,.three>.panel{margin:10px 0}.card,.note,.insight,tr{break-inside:avoid}.timeline,.wide{min-width:0}h1,h2,h3,summary{break-after:avoid}*{print-color-adjust:exact}th,td{padding:5px;font-size:9pt}.panel{padding:12px}.timeline{gap:2px}.timeline button{display:flex!important}.card.em{background:white}.card.em :is(.value,.label,.small){color:var(--ink)}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke-linejoin="round" stroke-width="2.4"><path d="M20 3 36 12 20 21 4 12Z" stroke="#91e2d0"/><path d="M4 20 20 29 36 20M4 28 20 37 36 28" stroke="#fff"/><path d="M20 12v9" stroke="#91e2d0"/></svg><b>DT007</b><i></i><span class="brandname">WebPKI Benchmark</span></div><div class="actions"><span class="tag">Báo cáo ngoại tuyến</span><button id="json"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Tải JSON</button><button id="print"><svg viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6Z"/></svg>In mục này</button></div></div></header>
+<nav aria-label="Mục báo cáo"><div class="wrap tabs" id="tabs"></div></nav>
+<main class="wrap" id="main"><noscript>Bật JavaScript để sử dụng các bảng so sánh và biểu đồ trong tệp này.</noscript></main>
+<footer class="wrap split"><span>DT007 · Trình xác minh chuỗi chứng thư số và chính sách thuật toán</span><span id="stamp"></span></footer>
+<script id="payload" type="application/json">%%DATA%%</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const D=JSON.parse($('payload').textContent), {config:C,environment:E,x509:X,ct:T,extended:A,history:H,oracle:O}=D;
+const {paper:P,ballot:B,result:R}=D.evidence;
+const F=(n,d=0)=>n==null?'—':Number(n).toLocaleString('vi-VN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pct=(n,d=1)=>n==null?'—':F(n*100,d)+'%';
+const speed=p=>F(p.speedup,2)+'×';
+const esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const label={B0:'B0 · Chỉ đọc',V1:'V1 · Cơ bản',V2:'V2 · Gốc',OPT:'V2 · Tối ưu',V3:'V3 · Thêm kiểm tra CA',REF:'CT · Quét tuần tự'};
+const pages={overview:'Tổng quan',paper:'Đối chiếu bài báo',speed:'Hiệu năng',x509:'Chứng thư X.509',ct:'Hạ tầng CT',method:'Tái lập'};
+const ext=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${text} ↗</a>`;
+const intro=(k,t,s)=>`<div class="intro"><div class="tag">${k}</div><h1>${t}</h1><p class="sub">${s}</p></div>`;
+const card=(k,v,s,em='')=>`<div class="card ${em}"><div class="label">${k}</div><div class="value">${v}</div><div class="small">${s}</div></div>`;
+const pill=(t,kind='')=>`<span class="pill ${kind}">${t}</span>`;
+const goto=(k,t)=>`<button class="link" data-view="${k}">${t} →</button>`;
+const note=(s,w='')=>`<div class="note ${w}">${s}</div>`;
+const table=(headers,rows,cls='')=>`<div class="scroll"><table class="${cls}"><thead><tr>${headers.map(t=>'<th>'+t+'</th>').join('')}</tr></thead><tbody>${rows.map(r=>'<tr>'+r.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`;
+const bar=(name,value,max,text,cls='')=>`<div class="barline"><span>${name}</span><div class="track"><div class="strip ${cls}" style="width:${100*value/(max||1)}%"></div></div><b>${text}</b></div>`;
+const bars=(name,w,key)=>{const a=w.stats[key].median_ms,b=w.stats.OPT.median_ms,m=Math.max(a,b);return `<div class="labelrow"><span>${name}</span><span class="green">${speed(w.pair)}</span></div>${bar('Gốc',a,m,F(a,3)+' ms')}${bar('Tối ưu',b,m,F(b,3)+' ms','fill')}`};
+const insight=(n,title,s,k,link)=>`<div class="insight"><span class="num">0${n}</span><div><h3>${title}</h3><p>${s}</p>${goto(k,link)}</div></div>`;
+const zipHint='Giải nén trọn bộ dự án để đo lại bằng Python. Các số liệu trong tệp HTML là kết quả đã lưu.';
+const cov=T.result.coverage, v2=A.metrics.V2,v3=A.metrics.V3;
+function overview(){
+ return intro('Tổng quan nghiên cứu','Bài báo WebPKI và kết quả thực nghiệm','Đối chiếu số liệu của Grindal và cộng sự (2025), sau đó đo hiệu năng trên hai chương trình của DT007.')+
+ `<div class="cards">${card('Hệ số tốc độ X.509',speed(X.pair),C.runs+' vòng · 200 ca mỗi vòng','em')}${card('Hệ số tốc độ CT',speed(T.pair),'89 mục log · 24 tháng')}${card('Ca bỏ sót ở V2 → V3',v2.fn+' → '+v3.fn,'Trên '+(v3.tp+v3.fn)+' đầu vào có lỗi')}${card('Độ phủ CT',F(24-cov.months_below_threshold)+' / 24','Tháng có ít nhất 3 nhà vận hành')}</div>
+ <div class="grid"><section class="panel"><div class="split"><h2>Thời gian xử lý trung vị</h2>${pill('Cùng đầu ra')}</div>
+ <p class="sub small">Mỗi biểu đồ dùng thang riêng. Thanh ngắn hơn là nhanh hơn.</p>
+ ${bars('X.509 · một đầu vào',X,'V2')}<div class="sectionline"></div>${bars('CT · một lần phân tích 24 tháng',T,'REF')}
+ <div class="sectionline"></div><p class="small">Hệ số tăng tốc dùng trung vị tỷ số thời gian của từng cặp vòng. Hai thanh thể hiện trung vị của từng lần xử lý.</p><div style="margin-top:10px">${goto('speed','Xem số đo và khoảng tin cậy')}</div></section>
+ <section class="panel"><h2>Ba kết quả cần trình bày</h2>
+ ${insight(1,'Tính lại tỷ lệ bỏ phiếu SC22',`Có ${B.issuers.yes} phiếu thuận trên ${B.issuers.yes+B.issuers.no} phiếu thuận hoặc chống. Tỷ lệ ${F(R.issuer_pct,2)}% làm tròn thành ${P.sc22.issuer_pct}% như bài báo.`,'paper','Kiểm tra phép tính')}
+ ${insight(2,'Kiểm tra thời hạn CA trung gian',`Bộ 12 ca gốc chưa kiểm tra hai trường hợp này. V3 phát hiện thêm ${v3.tp-v2.tp} ca hết hạn hoặc chưa có hiệu lực.`,'x509','Xem từng tình huống')}
+ ${insight(3,'Thay đổi điều kiện đếm CT',`Sáu tháng đầu năm 2026 chỉ có hai nhà vận hành phủ trọn tháng theo bộ lọc gốc. Có thể đổi ngưỡng để thấy tác động.`,'ct','Thử trên dữ liệu CT')}
+ </section></div>
+ ${note('<strong>Phạm vi kết luận.</strong> Bài báo nghiên cứu cách các tổ chức phối hợp quản trị WebPKI. Hai hệ số tăng tốc trên đo mã gốc và mã tối ưu của DT007 trên cùng máy. '+zipHint)}`;
+}
+function paper(){
+ const t=P.table2,u=P.common_crawl,g=B.issuers,b=B.consumers;
+ const readable=A.rows.filter(x=>x.days!=null),above=n=>D.evidence.duration[n].warnings;
+ return intro('01   /   Đối chiếu nguồn','Từ lá phiếu SC22 đến quy tắc thời hạn',`${ext(P.doi,esc(P.title))}<br>${esc(P.citation)}`)+
+ `<div class="dual"><section class="panel"><div class="split"><h2>Biểu quyết về thời hạn</h2>${pill(R.vote_match?'Khớp trang 11':'Cần kiểm tra',R.vote_match?'':'warn')}</div>
+ ${table(['Nhóm','Thuận','Chống','Trắng','Tỷ lệ thuận'],[['CA',g.yes,g.no,g.abstain,F(R.issuer_pct,2)+'%'],['Trình duyệt',b.yes,b.no,b.abstain,F(R.consumer_pct)+'%']],'numtable')}
+ <p class="mt"><b>${g.yes} / (${g.yes} + ${g.no}) = ${F(R.issuer_pct,2)}%</b>. Bài báo làm tròn thành ${P.sc22.issuer_pct}%. Hai phiếu trắng chỉ tính khi xét đủ số người tham gia.</p>
+ <p>Cả 7 bên sử dụng chứng thư đều tán thành. Phía CA chưa đạt mức 2/3 nên đề xuất không được thông qua.</p>
+ <p class="small">${ext(B.url,'CA/Browser Forum · SC022v2')} · ${B.published}</p></section>
+ <section class="panel"><h2>Thử giới hạn trên cùng bộ chứng thư</h2><p class="sub">Trang 11 mô tả mốc 825 ngày năm 2017. Cấu hình strict-2026 của đồ án dùng ${C.strict_days} ngày. Hai thanh bên dưới đếm cảnh báo PROF-001 khi chạy lại cùng bộ dữ liệu với từng ngưỡng.</p>
+ ${bar('825 ngày',above(825),readable.length,above(825)+' / '+readable.length)}
+ ${bar(C.strict_days+' ngày',above(C.strict_days),readable.length,above(C.strict_days)+' / '+readable.length,'fill')}
+ <div class="controls"><label for="days">Giới hạn</label><input id="days" type="range" min="60" max="950" value="${C.strict_days}"><b id="dayvalue"></b></div>
+ <div id="dayresult" class="note" aria-live="polite"></div>
+ <p class="small mt">Thanh trượt mô phỏng số ca vượt ngưỡng trong ${readable.length} chứng thư đọc được. Loại 10 đầu vào hỏng. PROF-001 là cảnh báo mức trung bình, không tự đổi PASS thành FAIL.</p></section></div>
+ <section class="panel"><h2>Đối chiếu từng đại lượng</h2>
+ ${table(['Nội dung','Bài báo','Đồ án tính hoặc đo được','Giới hạn diễn giải'],[
+ ['SC22 · tr. 11','35% CA ủng hộ. 7/7 trình duyệt ủng hộ.',F(R.issuer_pct,2)+'% CA và '+F(R.consumer_pct)+'% nhóm trình duyệt từ biên bản.',pill('Nguồn độc lập')],
+ ['Mẫu URL · tr. 5',F(u.returned)+' URL trả về chứng thư trên '+F(u.urls)+' URL.',F(R.sample_pct,4)+'% ≈ '+F(u.published_pct,1)+'%. Thời gian chờ '+u.timeout_seconds+' giây.',pill('Tính lại', 'grey')+' Không thu thập lại URL.'],
+ ['Bảng 2 · tr. 12',t.submitted+' đề xuất, '+t.quorum+' đủ túc số, '+t.passed+' thông qua.',`${t.both_support} + ${t.only_browsers} + ${t.only_cas} + ${t.neither} = ${R.table_total}. Tỷ lệ thông qua trong nhóm đủ túc số là ${F(R.pass_pct,2)}%.`,pill('Tính lại','grey')+' Dùng các ô đã công bố.'],
+ ['Thị phần CA · tr. 6, 11','Let’s Encrypt chiếm 62% ở tr. 6 và 61% ở tr. 11.',T.entries.filter(e=>e.operator==="Let's Encrypt").length+' / '+T.entries.length+' mục log thuộc nhà vận hành này trong bản CT.',pill('Khác đơn vị','warn')+' Số mục log không cho biết số chứng thư đã cấp.'],
+ ['Phân tích độ phủ CT','Bài báo mô tả cơ chế minh bạch chứng thư.',(24-cov.months_below_threshold)+'/24 tháng đạt ngưỡng 3 nhà vận hành.',pill('Đo bổ sung')+' Ngưỡng do đồ án chọn.'],
+ ['Thời gian và phát hiện lỗi','Không công bố benchmark cho trình xác minh này.',`Hệ số tốc độ V2 tối ưu so với V2 gốc là ${speed(X.pair)}. V3 giảm ${v2.fn-v3.fn} ca bỏ sót.`,pill('Đo bổ sung')+' Chỉ so sánh các phiên bản DT007.']
+ ],'wide')}
+ <p class="small mt">${esc(P.method)} Số phiếu được nhập từ biên bản công khai. Mã nguồn của hai phép tính nằm trong project-benchmark/evidence.py.</p></section>`;
+}
+function updateDuration(){
+ const n=+$('days').value, rows=A.rows.filter(c=>c.days!=null), count=rows.filter(c=>c.days>n).length;
+ $('dayvalue').textContent=n+' ngày';
+ $('dayresult').textContent=`${count}/${rows.length} chứng thư (${pct(count/rows.length)}) có thời hạn dài hơn ${n} ngày.`;
+}
+
+function speedPage(){
+ const info=(title,t,msg)=>`<section class="panel"><div class="split"><h2>${title}</h2>${pill('Đã đối chiếu đầu ra')}</div><div class="labelrow"><span class="green" style="font-size:30px">${speed(t.pair)}</span><span>${t.pair.wins}/${C.runs} vòng nhanh hơn</span></div><p>Khoảng tin cậy bootstrap 95% từ <b>${F(t.pair.low,2)}×</b> đến <b>${F(t.pair.high,2)}×</b>. ${t.pair.low<=1&&t.pair.high>=1?'Khoảng này chứa 1 nên chưa đủ bằng chứng về mức tăng tốc.':t.pair.speedup>1?'Thời gian giảm khoảng '+F(t.pair.reduction_pct,1)+'% theo hệ số ghép cặp.':'Bản tối ưu chạy chậm hơn trong lần đo này.'}</p><p class="small">${msg}</p></section>`;
+ const perf=(obj,ct)=>Object.entries(obj.stats).map(([k,s])=>[ct?(k==='REF'?'CT · Quét tuần tự':'CT · Lập chỉ mục'):label[k],F(s.count),F(s.median_ms,3),F(s.p95_ms,3),F(s.cpu_ms_unit,3),F(s.per_second),pct(s.cv_rounds)]);
+ return intro('02   /   Hiệu năng','Đo tốc độ khi giữ nguyên kết quả',`Python ${esc(E.python)} · ${esc(E.platform)} · ${esc(E.cpu)} · ${C.runs} vòng đo sau khởi động.`)+
+ `<div class="dual">${info('X.509 · V2 gốc và V2 tối ưu',X,'Chỉ giải mã leaf một lần. Tái sử dụng SHA-256 của từng chứng thư trong một lần kiểm tra. Vẫn kiểm tra chữ ký cho từng yêu cầu.')}${info('CT · Quét và lập chỉ mục',T,'Chuẩn hóa dữ liệu một lần và tìm hai biên tháng bằng tìm kiếm nhị phân. Cả hai nhánh cùng dùng quy tắc MMD đã sửa.')}</div>
+ <section class="panel"><div class="split"><h2>Kết quả theo phiên bản</h2><button id="perfCsv">Tải CSV</button></div>
+ ${table(['Phiên bản','Lượt đo','Trung vị (ms)','p95 (ms)','CPU (ms/lượt)','Lượt/giây','CV vòng'],[...perf(X,false),...perf(T,true)],'numtable wide')}
+ <p class="small mt">X.509 tính một lượt cho mỗi đầu vào. CT tính một lượt cho cả báo cáo 24 tháng, gồm cảnh báo. p95 là mức mà ít nhất 95% số lượt không vượt quá. CV là độ lệch chuẩn mẫu chia trung bình của các thời gian trung bình từng vòng.</p>
+ <div class="mt">${note('Chỉ ghép V2 gốc với V2 tối ưu, và CT quét tuần tự với CT lập chỉ mục. B0 chỉ đọc dữ liệu. V1, V2 và V3 áp dụng quy tắc khác nhau nên không dùng tỷ số giữa chúng để tuyên bố tối ưu.')}</div></section>
+ <section class="panel"><h2>Chi tiết từng cặp vòng</h2><p class="sub">Mỗi hàng dùng cùng thứ tự đầu vào cho hai phiên bản. Hệ số trên 1 nghĩa là bản tối ưu nhanh hơn.</p>
+ ${table(['Vòng','V2 gốc (ms)','V2 tối ưu (ms)','Hệ số X.509','CT gốc (ms)','CT tối ưu (ms)','Hệ số CT'],X.pair.pairs.map((p,i)=>[i+1,F(X.stats.V2.round_mean_ms[i],4),F(X.stats.OPT.round_mean_ms[i],4),F(p,2)+'×',F(T.stats.REF.round_mean_ms[i],4),F(T.stats.OPT.round_mean_ms[i],4),F(T.pair.pairs[i],2)+'×']),'numtable wide')}
+ <p class="small mt">Thời gian trung bình mỗi lượt trong từng vòng. Bootstrap lấy mẫu lại các vòng theo cặp 5.000 lần với seed ${C.seed}. Khoảng này mô tả dao động trên máy đo và bộ dữ liệu đã cố định.</p></section>`;
+}
+function xpage(){
+ return intro('03   /   Đánh giá X.509','Ca nào bị bỏ sót và vì sao?','Chọn bộ dữ liệu để phân biệt kết quả tái chạy 12 ca gốc với phép thử mở rộng. Mỗi đầu vào chỉ tính một lần khi đánh giá chất lượng.')+
+ `<div class="controls"><label>Bộ thử <select id="set"><option value="extended">200 ca · 20 tình huống mới</option><option value="original">12 ca · bộ gốc trên slide</option></select></label><button id="casesCsv">Tải CSV cả bộ</button></div><div id="metrics"></div>
+ <section class="panel"><div class="split"><h2>Tra cứu từng ca</h2><span id="nrows" class="pill grey"></span></div><div class="controls"><label>Phiên bản <select id="variant">${Object.keys(A.metrics).map(k=>`<option value="${k}" ${k==='V2'?'selected':''}>${label[k]}</option>`).join('')}</select></label>
+ <label>Hiển thị <select id="filter"><option value="delta">V2 khác V3</option><option value="all">Tất cả</option><option value="miss">Sai kết luận</option><option value="rule">Thiếu mã dự kiến</option><option value="warn">PASS có cảnh báo</option></select></label>
+ <label>Tình huống <select id="kind"></select></label></div><div id="examples"></div></section>
+ <section class="panel"><h2>Kiểm tra chéo với OpenSSL</h2><div id="oracle"></div></section>`;
+}
+function changeSet(){
+ const d=D[$('set').value],orig=d===D.original, m=d.metrics, rows=Object.entries(m).map(([k,r])=>[label[k],r.tp,r.fp,r.tn,r.fn,pct(r.precision),pct(r.recall,2),pct(r.fpr),r.warnings,r.rule_hits+'/'+r.rule_cases]);
+ const history=`Từ ${H.count} dòng đã lưu trong raw_results.json có ${H.mismatches.length} dòng khác mã lỗi hoặc kết luận. Lần chạy gốc trên Windows có trung vị V2 là ${F(H.median.V2,3)} ms. Không so chéo thời gian giữa hai máy.`;
+ $('metrics').innerHTML=`<div class="three">${card('V2 · Phát hiện lỗi',pct(m.V2.recall,2),m.V2.tp+' trên '+(m.V2.tp+m.V2.fn)+' ca lỗi')}${card('V3 · Phát hiện lỗi',pct(m.V3.recall,2),m.V3.tp+' trên '+(m.V3.tp+m.V3.fn)+' ca lỗi','em')}${card('V3 · Báo sai',m.V3.fp+' / '+(m.V3.fp+m.V3.tn),'Ca hợp lệ bị đánh dấu lỗi')}</div>
+ <section class="panel" style="margin-bottom:18px"><h2>Phát hiện lỗi theo cấu hình</h2>${table(['Phiên bản','TP','FP','TN','FN','Precision','Recall','FPR','PASS có cảnh báo','Đúng mã'],rows,'numtable wide')}
+ <p class="small mt">TP và FN là số lỗi phát hiện được và bỏ sót. FP và TN là số ca hợp lệ bị báo sai và được giữ lại. FAIL và ERROR đều tính là có lỗi. Cột “Đúng mã” đếm ca có mã kỳ vọng trong danh sách phát hiện, kể cả cảnh báo. B0 ghi PASS nếu đọc được dữ liệu.</p>
+ <div class="mt">${note(orig?history:'Hai nhóm CA trung gian hết hạn và chưa có hiệu lực có 10 ca mỗi nhóm. V2 chỉ xét thời hạn leaf. V3 kiểm tra thêm CA trung gian và trả về CHAIN-006 hoặc CHAIN-007. Mỗi nhóm dùng chung cấu trúc, vì vậy 200 ca này không đại diện cho Internet.')}</div></section>`;
+ $('kind').innerHTML='<option value="">Tất cả</option>'+[...new Map(d.rows.map(c=>[c.kind,c.title]))].map(([k,t])=>`<option value="${esc(k)}">${esc(t)}</option>`).join('');
+ $('filter').value=orig?'all':'delta'; changeRows();
+}
+function changeRows(){
+ const key=$('variant').value, kind=$('kind').value, filter=$('filter').value, d=D[$('set').value];
+ const rows=d.rows.filter(c=>{const r=c.results[key];return (!kind||kind===c.kind)&&({all:true,miss:c.expected!==r.verdict,rule:c.rule&&!r.rules.includes(c.rule),warn:r.verdict==='PASS'&&r.rules.length>0,delta:c.results.V2.verdict!==c.results.V3.verdict})[filter]});
+ $('nrows').textContent=rows.length+' / '+d.rows.length+' ca';
+ $('examples').innerHTML=rows.length?table(['Mã ca','Tình huống','Nhãn','Mã kỳ vọng',label[key],'Mã thực tế','V3'],rows.map(c=>{let r=c.results[key];return [esc(c.id),esc(c.title),esc(c.expected),esc(c.rule||'—'),pill(esc(r.verdict),r.verdict===c.expected?'grey':'warn'),esc(r.rules.join(', ')||'—'),esc(c.results.V3.verdict)]}),'wide'):note('Không có ca nào thỏa bộ lọc. Chọn “Tất cả” để xem toàn bộ.');
+}
+function oracle(){
+ if(O.status==='SKIP')return esc(O.why);
+ return `<p class="sub">${esc(O.version)} · ${O.rows.filter(r=>r.matches).length}/${O.rows.length} ca trùng kết quả mong đợi. Phạm vi gồm RSA hợp lệ, CA trung gian hết hạn và CA trung gian chưa có hiệu lực.</p>
+ <details><summary>Xem kết quả lệnh verify</summary>${table(['Mã ca','Nhãn','Mã thoát','Đầu ra'],O.rows.map(r=>[esc(r.id),r.expected,r.code,'<code>'+esc(r.output)+'</code>']),'wide')}</details>`;
+}
+function ctPage(){
+ const f=T.result.mmd_risk,partial=T.result.mmd_any_overlap;
+ return intro('04   /   Certificate Transparency','Độ phủ theo tháng hết hạn',`Bản dữ liệu Google CT v${esc(T.version)} có ${T.entries.length} mục thuộc ${T.result.operators_total} nhà vận hành. Chỉ đếm các khoảng khai báo phủ trọn một tháng UTC.`)+
+ `<section class="panel"><div class="split"><h2>Thử thay đổi giả định</h2><button id="reset">Khôi phục mặc định</button></div><div class="controls">
+ <label>Ngưỡng nhà vận hành <select id="threshold">${Array.from({length:12},(_,i)=>`<option ${i===2?'selected':''}>${i+1}</option>`).join('')}</select></label>
+ ${['usable','qualified','readonly'].map(s=>`<label><input type="checkbox" id="${s}" checked>${s} (${T.result.states[s]})</label>`).join('')}</div>
+ <div id="ctstats" aria-live="polite"></div>
+ <div class="split"><h3>Nhà vận hành theo tháng</h3><div class="legend"><span><i class="dot fill"></i>Đạt ngưỡng</span><span><i class="dot rust"></i>Dưới ngưỡng</span></div></div>
+ <div class="scroll" style="margin-top:0"><div class="timeline" id="months"></div></div>
+ <div id="monthDetail"></div>
+ <div class="split mt"><p class="small">Chọn cột để xem nhà vận hành. Loại ${T.result.states.retired} mục retired ở mọi kịch bản.</p><button id="ctCsv">Tải CSV theo bộ lọc</button></div></section>
+ <section class="panel"><div class="split"><h2>Đo trực tiếp trên trình duyệt</h2><button class="primary" id="jsBench">Chạy benchmark CT</button></div>
+ <p class="sub">So sánh quét từng tháng và lập chỉ mục trên cùng bộ lọc. Phép đo JavaScript chỉ tính số mục và danh sách nhà vận hành theo tháng. Thời gian này tách riêng khỏi kết quả Python.</p>
+ <div class="mt" id="jsResult" role="status"></div></section>
+ <section class="panel"><h2>Giới hạn khi đọc số liệu</h2>
+ <p class="sub">Bộ lọc mặc định giữ cách tính của đồ án, gồm usable, qualified và readonly. Đây là độ phủ theo metadata của một bản chụp, không biểu thị log thực sự nhận chứng thư ở từng tháng. Dữ liệu không dùng để thực thi chính sách CT ngoài Chrome.</p>
+ <p class="mt"><b>Hai cách tính MMD với bộ lọc mặc định.</b> Slide 26 đếm ${f.active_entries_in_window} mục phủ trọn ít nhất một tháng, trong đó ${f.entries_above_threshold} mục có MMD trên 1 giờ (${F(f.share_slow_pct,1)}%). Nếu tính cả mục chỉ giao một phần với cửa sổ, kết quả là ${partial.entries_above_threshold}/${partial.active_entries_in_window} (${F(partial.share_slow_pct,1)}%). Bốn mục bổ sung bắt đầu giữa tháng 12/2027. MMD là giới hạn thời gian hợp nhất được khai báo, không đo độ trễ thực tế.</p></section>`;
+}
+const edges=Array.from({length:25},(_,i)=>new Date(Date.UTC(2026,i,1)).toISOString().replace('.000',''));
+const modes=['usable','qualified','readonly'];
+function sumLogs(rows){return {n:rows.length,names:[...new Set(rows.map(e=>e.operator))].sort()}}
+function scan(logs){return edges.slice(0,24).map((m,i)=>sumLogs(logs.filter(e=>e.start<=m&&e.end>=edges[i+1])))}
+function bound(t,right){
+ let a=0,b=edges.length;while(a<b){let mid=(a+b)>>1;if(edges[mid]<t||(right&&edges[mid]===t))a=mid+1;else b=mid}return a;
+}
+function indexLogs(logs){
+ const out=Array.from({length:24},()=>[]);
+ for(const e of logs){let stop=bound(e.end,true)-1;for(let i=bound(e.start,false);i<stop;i++)out[i].push(e)}
+ return out.map(sumLogs)
+}
+let ctRows,chosen=0;
+function selectedLogs(){return T.entries.filter(e=>modes.includes(e.state)&&$(e.state).checked)}
+function ctUpdate(){
+ const k=+$('threshold').value, logs=selectedLogs();
+ ctRows=scan(logs);
+ const n=ctRows.filter(r=>r.names.length>=k).length, low=Math.min(...ctRows.map(r=>r.names.length));
+ $('ctstats').innerHTML=`<div class="three">${card('Độ phủ',pct(n/24,1),n+' trong 24 tháng','em')}${card('Tháng dưới ngưỡng',24-n,'Ít hơn '+k+' nhà vận hành')}${card('Ít nhất trong một tháng',low,'Nhà vận hành khác nhau')}</div>`;
+ $('months').innerHTML=ctRows.map((r,i)=>`<button class="month" data-index="${i}" aria-label="${edges[i].slice(0,7)} có ${r.names.length} nhà vận hành"><b>${r.names.length}</b><i class="${r.names.length>=k?'fill':'rust'}" style="height:${Math.max(2,13*r.names.length)}px"></i><small>${edges[i].slice(5,7)}</small></button>`).join('')+'<div class="year">2026</div><div class="year">2027</div>';
+ $('jsResult').textContent='';selectMonth(chosen);
+}
+function selectMonth(i){
+ chosen=i;document.querySelectorAll('.month').forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.index)===i)));
+ const r=ctRows[i];$('monthDetail').innerHTML=note(`<b>${edges[i].slice(0,7)} · ${r.n} mục log · ${r.names.length} nhà vận hành</b><br>${esc(r.names.join(' · ')||'Không có mục phù hợp.')}`,r.names.length<+$('threshold').value?'warn':'');
+}
+function jsBench(){
+ const btn=$('jsBench'),target=$('jsResult');btn.disabled=true;target.textContent='Đang đối chiếu 24 tháng và đo 10 vòng…';
+ setTimeout(()=>{
+ try{
+ const logs=selectedLogs(), same=JSON.stringify(scan(logs))===JSON.stringify(indexLogs(logs));
+ if(!same||!logs.length){target.textContent=same?'Chọn ít nhất một trạng thái.':'Hai thuật toán cho kết quả khác nhau. Dừng đo.';return}
+ let guard=0;const loop=(fn,n)=>{let s=performance.now();for(let i=0;i<n;i++)guard+=fn(logs)[i%24].n;return (performance.now()-s)/n};
+ loop(scan,20);loop(indexLogs,20);
+ const a=[],b=[],ratios=[];
+ for(let i=0;i<10;i++){if(i%2){b.push(loop(indexLogs,250));a.push(loop(scan,250))}else{a.push(loop(scan,250));b.push(loop(indexLogs,250))}ratios.push(a[i]/b[i])}
+ const median=v=>{v.sort((a,b)=>a-b);return (v[4]+v[5])/2};
+ target.dataset.guard=guard;
+ target.innerHTML=ratios.every(Number.isFinite)&&a.every(t=>t>0)?note(`<b>JavaScript · khớp 24/24 tháng.</b> Quét ${F(median(a),4)} ms/lượt, lập chỉ mục ${F(median(b),4)} ms/lượt. Hệ số ghép cặp ${F(median(ratios),2)}×. Mỗi vòng gồm 250 lượt cho mỗi cách, đảo thứ tự qua 10 vòng. Hệ số dưới 1 nghĩa là lập chỉ mục chậm hơn.`):note('Đồng hồ trình duyệt không đủ độ phân giải để đo.','warn');
+ }finally{btn.disabled=false}
+ },40);
+}
+
+function method(){
+ return intro('05   /   Tái lập','Chạy lại trên máy của bạn','Báo cáo này hoạt động ngoại tuyến. Để đo X.509 và CT trên máy khác, dùng mã Python trong gói dự án.')+
+ `<div class="dual"><section class="panel"><h2>Chạy trên Windows</h2>
+ <div class="insight"><span class="num">01</span><div><h3>Giải nén và mở thư mục gốc</h3><p>Để xem bản có sẵn, mở DT007_Benchmark.html. Tệp này tự chứa số liệu và giao diện.</p></div></div>
+ <div class="insight"><span class="num">02</span><div><h3>Chuẩn bị Python 3.13</h3><p>Nếu chưa cài đủ thư viện, chạy CAI_DAT.bat một lần khi có mạng. Chương trình tạo môi trường riêng trong .venv-bench.</p></div></div>
+ <div class="insight"><span class="num">03</span><div><h3>Nhấp đúp CHAY_BENCHMARK.bat</h3><p>Kết quả được lưu theo từng lần trong project-benchmark/runs. Bản HTML ở thư mục gốc được cập nhật sau khi hoàn thành.</p></div></div>
+ <pre>.venv-bench\\Scripts\\python.exe project-benchmark\\run.py --runs ${C.runs} --seed ${C.seed} --open</pre>
+ <p class="small">Nếu thiếu OpenSSL CLI, phần kiểm tra chéo ghi SKIP. Để thử V3 trong giao diện cũ, chọn cấu hình strict-intermediate.yaml.</p></section>
+ <section class="panel"><h2>Môi trường đo</h2>
+ ${table(['Thành phần','Bản đã chạy'],[['Hệ điều hành',esc(E.platform)],['Bộ xử lý',esc(E.cpu)],['Python',esc(E.python)],['Thư viện',Object.entries(E.versions).map(([k,v])=>esc(k)+' '+esc(v)).join(' · ')],['Thư viện mật mã',esc(E.openssl)],['Thời điểm đo (UTC)',esc(C.started)],['Xác minh tại (UTC)',esc(C.at)],['Số vòng',C.runs+' · seed '+C.seed],['Dòng thời gian đo',F(C.raw_n)+' dòng trong timings.csv']])}
+ </section></div>
+ <section class="panel"><h2>Cách đo và tiêu chí dừng</h2>
+ <p class="sub">Nạp sẵn tệp, cấu hình, CA trung gian và điểm tin cậy. Mỗi phép đo X.509 bắt đầu từ bytes của leaf. Phép đo CT bắt đầu từ JSON đã đọc. Không cộng thời gian đọc đĩa, khởi động Python, kết xuất HTML hoặc chạy OpenSSL.</p>
+ <p>Chạy khởi động một lượt rồi xáo thứ tự 200 ca theo seed, giữ cùng thứ tự cho các phiên bản trong một vòng. CT phân tích ${T.repeats} lần mỗi vòng cho mỗi cách. Đảo thứ tự tương đối của hai phiên bản giữa các vòng. Đồng hồ perf_counter_ns đo thời gian thực. process_time_ns đo CPU gần đúng, gồm chi phí thu thập từng lô.</p>
+ <p>Nếu kết quả khác nhau, chương trình dừng trước khi công bố hệ số. So sánh báo cáo X.509 sau khi loại hai trường phụ thuộc đồng hồ. Với CT, so sánh cả báo cáo, từng tháng và danh sách cảnh báo. Không áp dụng điều kiện tương đương cho V3 vì phiên bản này thêm kiểm tra.</p>
+ <details><summary>Nguồn và SHA-256</summary>
+ ${table(['Nguồn','SHA-256'],[[ext(P.doi,'PDF gốc'),'<code>'+esc(P.pdf_sha256)+'</code>'],[ext(T.source,'Google CT v'+esc(T.version))+' · '+esc(T.date),'<code>'+esc(T.sha256)+'</code>'],['Lab 200','<code>'+esc(C.dataset_sha256)+'</code>'],...Object.entries(C.policies).map(([k,v])=>[label[k],'<code>'+esc(v)+'</code>'])])}
+ <p class="small">Phiên bản CT đóng gói đã được kiểm tra SHA-256, schema và chữ ký với khóa đi kèm. Liên kết nguồn có thể trả về phiên bản CT khác. Mỗi lần chạy có sources.json và checksums.json riêng.</p></details>
+ <details><summary>Phạm vi và gợi ý khi bảo vệ</summary>
+ <p>“Em dùng biên bản SC22 để đối chiếu phát hiện của bài báo, rồi kiểm tra tác động của giới hạn thời hạn trên dữ liệu lab. Em đo hiệu năng giữa hai bản cùng chức năng của dự án. Em đánh giá riêng V3 vì đã thay đổi quy tắc.”</p>
+ <p>“Các ca thử dùng tên miền .test và CA tự tạo. Chưa có dữ liệu đại diện cho toàn bộ WebPKI. Mã hiện tại không xử lý đầy đủ mọi đường dẫn tin cậy, thu hồi và mọi ràng buộc của chứng thư. Dữ liệu CT chỉ là thông tin mô tả.”</p></details>
+ </section>`;
+}
+function download(name,text,type){
+ const a=document.createElement('a'),url=URL.createObjectURL(new Blob([text],{type:type+';charset=utf-8'}));
+ a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);
+}
+function csv(name,rows){
+ const encode=x=>{let s=String(x??'');if(/^[=+@\-\t\r]/.test(s)&&typeof x==='string')s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
+ download(name,'\ufeff'+rows.map(r=>r.map(encode).join(',')).join('\r\n'),'text/csv');
+}
+function draw(){
+ const key=Object.hasOwn(pages,location.hash.slice(1))?location.hash.slice(1):'overview';
+ $('tabs').innerHTML=Object.entries(pages).map(([k,v])=>`<button data-view="${k}" ${key===k?'aria-current="page"':''}>${v}</button>`).join('');
+ $('main').innerHTML=({overview,paper,speed:speedPage,x509:xpage,ct:ctPage,method})[key]();
+ $('stamp').textContent='Mã lần đo  '+C.id;
+ if(key==='paper'){$('days').oninput=updateDuration;updateDuration()}
+ if(key==='speed')$('perfCsv').onclick=()=>csv('DT007_performance.csv',[['workload','variant','n','median_ms','p95_ms','cpu_ms_unit','per_second','cv_rounds'],...['x509','ct'].flatMap(part=>Object.entries(D[part].stats).map(([k,r])=>[part,k,r.count,r.median_ms,r.p95_ms,r.cpu_ms_unit,r.per_second,r.cv_rounds]))]);
+ if(key==='x509'){
+  $('set').onchange=changeSet;['variant','filter','kind'].forEach(k=>$(k).onchange=changeRows);changeSet();$('oracle').innerHTML=oracle();
+  $('casesCsv').onclick=()=>csv('DT007_'+$('set').value+'.csv',[['case','title','expected','rule','variant','verdict','rules'],...D[$('set').value].rows.flatMap(c=>Object.entries(c.results).map(([k,r])=>[c.id,c.title,c.expected,c.rule,k,r.verdict,r.rules.join(' ')]))]);
+ }
+ if(key==='ct'){
+  [...modes,'threshold'].forEach(k=>$(k).onchange=ctUpdate);
+  $('months').onclick=e=>{const b=e.target.closest('button');if(b)selectMonth(+b.dataset.index)};
+  $('reset').onclick=()=>{modes.forEach(k=>$(k).checked=true);$('threshold').value=3;chosen=0;ctUpdate()};
+  $('jsBench').onclick=jsBench;
+  $('ctCsv').onclick=()=>csv('DT007_CT.csv',[['month','filter','min_operators','entries','operators','meets_threshold','names'],...ctRows.map((r,i)=>[edges[i].slice(0,7),modes.filter(k=>$(k).checked).join(' '),$('threshold').value,r.n,r.names.length,r.names.length>=+$('threshold').value,r.names.join(' | ')])]);
+  ctUpdate();
+ }
+ const active=document.querySelector('[aria-current=page]');
+ if(active.offsetLeft+active.offsetWidth>$('tabs').clientWidth||$('tabs').scrollLeft>0)$('tabs').scrollLeft=active.offsetLeft-25;
+ window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-view]');if(b)location.hash=b.dataset.view});
+$('json').onclick=()=>download('DT007_summary.json',JSON.stringify(D,null,2),'application/json');
+$('print').onclick=()=>window.print();
+window.addEventListener('hashchange',draw);draw();
+</script>
+</body>
+</html>

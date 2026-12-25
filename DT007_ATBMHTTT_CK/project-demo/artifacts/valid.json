@@ -1,0 +1,66 @@
+{
+  "certificate": {
+    "common_name": "valid.test",
+    "eku_server_auth": true,
+    "fingerprint_sha256": "211656c443eacf76347d95cde63c77ca0221c8ad053b2182fa36c4c6ac2258d1",
+    "has_san_extension": true,
+    "is_ca": false,
+    "issuer": "CN=Lab Intermediate CA",
+    "key_size": 2048,
+    "key_type": "RSA",
+    "not_after": "2027-03-05T00:00:00Z",
+    "not_before": "2026-12-05T00:00:00Z",
+    "path_length": null,
+    "sans_dns": [
+      "valid.test",
+      "www.valid.test"
+    ],
+    "sans_ip": [],
+    "sans_other": [],
+    "serial_hex": "3548382a37ec6f8e97c02c9c42d548873d42d55",
+    "signature_algorithm": "sha256WithRSAEncryption",
+    "signature_hash": "SHA256",
+    "subject": "CN=valid.test",
+    "validity_days": 90
+  },
+  "chain": {
+    "complete": true,
+    "nodes": [
+      {
+        "fingerprint_sha256": "211656c443eacf76347d95cde63c77ca0221c8ad053b2182fa36c4c6ac2258d1",
+        "is_ca": false,
+        "subject": "CN=valid.test",
+        "trusted": false
+      },
+      {
+        "fingerprint_sha256": "45a78df049d932d98b9b59e1064870c41a4587007c1a2b99a1dbb82db51851ac",
+        "is_ca": true,
+        "subject": "CN=Lab Intermediate CA",
+        "trusted": false
+      },
+      {
+        "fingerprint_sha256": "380927f292d60b0d24c59db5375e2b0850062327c55759cd3d4cb443f48eb8d9",
+        "is_ca": true,
+        "subject": "CN=Lab Root CA",
+        "trusted": true
+      }
+    ],
+    "reason": "chạm trust anchor"
+  },
+  "evaluated_at": "2026-12-06T10:05:06Z",
+  "findings": [],
+  "hostname": "valid.test",
+  "input_error": "",
+  "policy_name": "strict-2026",
+  "policy_sha256": "dac7db93bcb9e43c25e34126e1e45bfb7f9a8cb3a584f8e8759c5e5ac82ee279",
+  "provenance": {},
+  "runtime_ms": 4.761,
+  "severity_counts": {
+    "critical": 0,
+    "high": 0,
+    "info": 0,
+    "low": 0,
+    "medium": 0
+  },
+  "verdict": "PASS"
+}

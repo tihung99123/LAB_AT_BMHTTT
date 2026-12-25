@@ -1,0 +1,12 @@
+{
+  "title": "Non-governmental governance of trust on the internet: WebPKI as public good",
+  "citation": "K. Grindal, M. Mueller & V. Srivastava (2025). Journal of Cybersecurity, 11(1), tyaf018.",
+  "doi": "https://doi.org/10.1093/cybsec/tyaf018",
+  "pdf_sha256": "8f1d9b5a0d3b705afd43835f1c7f64f21ace6414651c4e5fa278fe59be1b913c",
+  "method": "Các số liệu được nhập thủ công từ bản PDF trong gói. Kiểm tra băm xác định phiên bản, không tự xác minh từng câu trích.",
+  "common_crawl": {"page": 5, "urls": 1000000, "returned": 487476, "published_pct": 48.7, "issuers": 2366, "timeout_seconds": 10},
+  "le_share": [{"page":6,"pct":62},{"page":11,"pct":61}],
+  "sc22": {"page": 11, "issuer_pct": 35, "consumer_yes": 7, "passed": false},
+  "lifetime": {"page": 11, "days_2017": 825, "months_debated": 13},
+  "table2": {"page": 12, "submitted": 209, "quorum": 186, "passed": 167, "both_support": 167, "only_browsers": 7, "only_cas": 8, "neither": 4}
+}

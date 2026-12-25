@@ -1,0 +1,18 @@
+[project]
+name = "certverifier-demo"
+version = "0.1.0"
+description = "Offline-first X.509 certificate verifier for DT007"
+requires-python = ">=3.13"
+dependencies = [
+  "cryptography>=51,<52",
+  "PyYAML>=6,<7",
+  "jsonschema>=4,<5",
+]
+
+[project.scripts]
+certverifier = "certverifier.cli:main"
+certverifier-gui = "certverifier.gui:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

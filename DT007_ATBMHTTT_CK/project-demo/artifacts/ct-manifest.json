@@ -1,0 +1,38 @@
+{
+  "sha256": "d72a7adb7821d7af9c0712b21cdb31caa545d07218cadc6e2936f2ef27509963",
+  "source": "..\\docs\\assets\\log_list_v3_snapshot_20261206.json",
+  "summary": {
+    "disclaimer": "Log-entry share only. Not CA market share, not certificate share, not SCT contribution.",
+    "entries": 89,
+    "hhi_over_entries": 1122,
+    "log_list_timestamp": "2026-12-05T13:37:55Z",
+    "mmd": {
+      "60": 63,
+      "86400": 26
+    },
+    "operator_entries": {
+      "Cloudflare": 2,
+      "DigiCert": 6,
+      "Geomys": 11,
+      "GoDaddy": 5,
+      "Google": 10,
+      "HARICA": 4,
+      "IPng Networks": 11,
+      "Let's Encrypt": 11,
+      "Microsec": 5,
+      "Sectigo": 16,
+      "TrustAsia": 8
+    },
+    "operators": 11,
+    "payload_version": "99.2",
+    "states": {
+      "qualified": 25,
+      "readonly": 6,
+      "retired": 3,
+      "usable": 55
+    },
+    "top1_share_pct": 18.0,
+    "top3_share_pct": 42.7,
+    "unique_log_ids": 89
+  }
+}

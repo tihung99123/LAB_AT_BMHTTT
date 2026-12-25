@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test / type-check cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Lưu ý: artifacts/ được GIỮ LẠI (summary.json, raw_results.json,
+# coverage/valid/expired/...) vì README, docs 06/07/09/11/19/20
+# và GUI tab "Thực nghiệm"/"Phân tích lỗi" đọc trực tiếp các file này.
+# data/fixtures/*.pem cũng là input tái lập được trích dẫn trong docs.
+
+# Hệ điều hành / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/

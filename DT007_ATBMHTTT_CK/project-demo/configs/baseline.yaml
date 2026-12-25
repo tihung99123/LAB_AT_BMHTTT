@@ -1,0 +1,7 @@
+name: compat
+min_rsa_bits: 2048
+min_ec_bits: 256
+weak_hashes: [MD5, SHA-1, SHA1]
+enforce_max_validity: false
+require_server_auth_eku: false
+leaf_must_not_be_ca: true

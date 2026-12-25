@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8"><title>Certificate verifier report</title>
+<style>body{font:15px system-ui;max-width:1100px;margin:2rem auto} .verdict{font-size:2rem;font-weight:bold} pre{background:#f4f4f4;padding:1rem;overflow:auto} table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.4rem;text-align:left;vertical-align:top}</style>
+<h1>Certificate verifier report</h1>
+<p class="verdict">Verdict: PASS</p>
+<p>Policy: strict-2026 · Hostname: valid.test · Runtime: 4.761 ms</p>
+<h2>Certificate</h2><pre>{
+  &quot;subject&quot;: &quot;CN=valid.test&quot;,
+  &quot;issuer&quot;: &quot;CN=Lab Intermediate CA&quot;,
+  &quot;common_name&quot;: &quot;valid.test&quot;,
+  &quot;serial_hex&quot;: &quot;3548382a37ec6f8e97c02c9c42d548873d42d55&quot;,
+  &quot;fingerprint_sha256&quot;: &quot;211656c443eacf76347d95cde63c77ca0221c8ad053b2182fa36c4c6ac2258d1&quot;,
+  &quot;not_before&quot;: &quot;2026-12-05T00:00:00Z&quot;,
+  &quot;not_after&quot;: &quot;2027-03-05T00:00:00Z&quot;,
+  &quot;validity_days&quot;: 90,
+  &quot;is_ca&quot;: false,
+  &quot;path_length&quot;: null,
+  &quot;key_type&quot;: &quot;RSA&quot;,
+  &quot;key_size&quot;: 2048,
+  &quot;signature_algorithm&quot;: &quot;sha256WithRSAEncryption&quot;,
+  &quot;signature_hash&quot;: &quot;SHA256&quot;,
+  &quot;has_san_extension&quot;: true,
+  &quot;sans_dns&quot;: [
+    &quot;valid.test&quot;,
+    &quot;www.valid.test&quot;
+  ],
+  &quot;sans_ip&quot;: [],
+  &quot;sans_other&quot;: [],
+  &quot;eku_server_auth&quot;: true
+}</pre>
+<h2>Findings</h2><table><thead><tr><th>Rule</th><th>Severity</th><th>Message</th><th>Evidence</th><th>Remediation</th><th>Source</th></tr></thead><tbody></tbody></table>

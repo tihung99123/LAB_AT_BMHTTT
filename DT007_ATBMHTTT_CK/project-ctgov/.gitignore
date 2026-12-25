@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test / type-check cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Nguồn dữ liệu gốc & artifact (coverage-*.json/.md, timeline-*.json)
+# được GIỮ LẠI vì README/docs trích dẫn trực tiếp.
+
+# Hệ điều hành / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/

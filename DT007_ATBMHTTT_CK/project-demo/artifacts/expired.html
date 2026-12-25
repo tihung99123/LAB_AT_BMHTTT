@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8"><title>Certificate verifier report</title>
+<style>body{font:15px system-ui;max-width:1100px;margin:2rem auto} .verdict{font-size:2rem;font-weight:bold} pre{background:#f4f4f4;padding:1rem;overflow:auto} table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.4rem;text-align:left;vertical-align:top}</style>
+<h1>Certificate verifier report</h1>
+<p class="verdict">Verdict: FAIL</p>
+<p>Policy: strict-2026 · Hostname: expired.test · Runtime: 3.714 ms</p>
+<h2>Certificate</h2><pre>{
+  &quot;subject&quot;: &quot;CN=expired.test&quot;,
+  &quot;issuer&quot;: &quot;CN=Lab Intermediate CA&quot;,
+  &quot;common_name&quot;: &quot;expired.test&quot;,
+  &quot;serial_hex&quot;: &quot;6adc61f82ab8ac2cd23d2e4a4b8b10b242493f3f&quot;,
+  &quot;fingerprint_sha256&quot;: &quot;a751bdf74a11d2980639d355d0dd96a5b2a20c8a1c01dfd42b073b47d2ea00ff&quot;,
+  &quot;not_before&quot;: &quot;2025-11-01T00:00:00Z&quot;,
+  &quot;not_after&quot;: &quot;2025-12-01T00:00:00Z&quot;,
+  &quot;validity_days&quot;: 30,
+  &quot;is_ca&quot;: false,
+  &quot;path_length&quot;: null,
+  &quot;key_type&quot;: &quot;RSA&quot;,
+  &quot;key_size&quot;: 2048,
+  &quot;signature_algorithm&quot;: &quot;sha256WithRSAEncryption&quot;,
+  &quot;signature_hash&quot;: &quot;SHA256&quot;,
+  &quot;has_san_extension&quot;: true,
+  &quot;sans_dns&quot;: [
+    &quot;expired.test&quot;
+  ],
+  &quot;sans_ip&quot;: [],
+  &quot;sans_other&quot;: [],
+  &quot;eku_server_auth&quot;: true
+}</pre>
+<h2>Findings</h2><table><thead><tr><th>Rule</th><th>Severity</th><th>Message</th><th>Evidence</th><th>Remediation</th><th>Source</th></tr></thead><tbody><tr><td>TIME-002</td><td>critical</td><td>Chứng thư đã hết hạn</td><td>not_after=2025-12-01T00:00:00Z, quá hạn 370.4 ngày</td><td>Cấp lại chứng thư</td><td>RFC 5280 §4.1.2.5</td></tr></tbody></table>

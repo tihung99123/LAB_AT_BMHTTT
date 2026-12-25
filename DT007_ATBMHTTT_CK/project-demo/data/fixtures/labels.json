@@ -1,0 +1,90 @@
+{
+  "broken_chain.pem": {
+    "faults": [
+      "CHAIN-001"
+    ],
+    "hostname": "broken.test",
+    "verdict": "FAIL"
+  },
+  "expired.pem": {
+    "faults": [
+      "TIME-002"
+    ],
+    "hostname": "expired.test",
+    "verdict": "FAIL"
+  },
+  "leaf_is_ca.pem": {
+    "faults": [
+      "PROF-004"
+    ],
+    "hostname": null,
+    "note": "ALG-001 (SHA-1) không sinh được fixture vì cryptography>=51 từ chối ký SHA-1; rule này được test ở mức unit trên CertificateRecord.",
+    "verdict": "FAIL"
+  },
+  "long_validity.pem": {
+    "faults": [
+      "PROF-001-strict-only"
+    ],
+    "hostname": "longvalid.test",
+    "note": "STRICT chỉ thêm finding MEDIUM (cảnh báo), không lật verdict — đúng thiết kế docs/06.",
+    "strict_verdict": "PASS",
+    "verdict": "PASS"
+  },
+  "malformed.pem": {
+    "faults": [
+      "INPUT-001"
+    ],
+    "hostname": null,
+    "verdict": "ERROR"
+  },
+  "missing_san.pem": {
+    "faults": [
+      "PROF-002"
+    ],
+    "hostname": "nosan.test",
+    "verdict": "FAIL"
+  },
+  "non_ca_child.pem": {
+    "chain": "non_ca_intermediate.pem",
+    "faults": [
+      "CHAIN-003"
+    ],
+    "hostname": "child.test",
+    "verdict": "FAIL"
+  },
+  "not_yet_valid.pem": {
+    "faults": [
+      "TIME-001"
+    ],
+    "hostname": "future.test",
+    "verdict": "FAIL"
+  },
+  "pathlen_violation.pem": {
+    "chain": "pathlen_chain.pem",
+    "faults": [
+      "CHAIN-004"
+    ],
+    "hostname": "pathlen.test",
+    "trust": "pathlen_trust.pem",
+    "verdict": "FAIL"
+  },
+  "rsa_1024.pem": {
+    "faults": [
+      "ALG-002"
+    ],
+    "hostname": "weak-rsa.test",
+    "verdict": "FAIL"
+  },
+  "valid.pem": {
+    "faults": [],
+    "hostname": "valid.test",
+    "verdict": "PASS"
+  },
+  "wrong_hostname.pem": {
+    "faults": [
+      "HOST-001"
+    ],
+    "hostname": "valid.test",
+    "verdict": "FAIL"
+  }
+}

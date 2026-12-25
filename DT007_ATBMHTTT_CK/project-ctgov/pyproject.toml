@@ -1,0 +1,14 @@
+[project]
+name = "ctgov"
+version = "0.1.0"
+description = "CT log-list governance coverage analyzer for DT007 (second project)"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+ctgov = "ctgov.cli:main"
+ctgov-gui = "ctgov.gui:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

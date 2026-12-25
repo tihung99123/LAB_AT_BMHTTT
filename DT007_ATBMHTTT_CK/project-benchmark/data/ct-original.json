@@ -1,0 +1,489 @@
+{
+  "coverage": {
+    "coverage_score": 0.75,
+    "longest_single_operator_run": 0,
+    "mean_operators_in_a_month": 8.38,
+    "min_operators_in_a_month": 2,
+    "months_below_threshold": 6,
+    "single_operator_months": [],
+    "threshold": 3,
+    "worst_month": {
+      "entries": 3,
+      "hhi_operators": 5556,
+      "min_mmd": 86400,
+      "month": "2026-01",
+      "operator_names": [
+        "Cloudflare",
+        "TrustAsia"
+      ],
+      "operators": 2
+    }
+  },
+  "disclaimer": "Đơn vị đo là log entry/operator, không phải certificate share. Không dùng để thực thi CT enforcement ngoài Chrome.",
+  "entries_total": 89,
+  "findings": [
+    {
+      "code": "GOV-002",
+      "evidence": "6/24 tháng, thấp nhất 2 operator",
+      "message": "Có tháng dưới ngưỡng 3 operator",
+      "remediation": "Bổ sung log hoặc mở rộng temporal interval của operator hiện có",
+      "severity": "high"
+    },
+    {
+      "code": "GOV-004",
+      "evidence": "Let's Encrypt/letsencrypt_oak2026h2 end=2027-01-20T00:00:00Z",
+      "message": "Entry retired nhưng end_exclusive ở tương lai",
+      "remediation": "Lọc đồng thời state và temporal interval khi thống kê",
+      "severity": "low"
+    }
+  ],
+  "lifecycle": {
+    "readonly_entries": 6,
+    "retired_with_future_end": [
+      {
+        "end": "2027-01-20T00:00:00Z",
+        "name": "letsencrypt_oak2026h2",
+        "operator": "Let's Encrypt"
+      }
+    ]
+  },
+  "mmd_risk": {
+    "active_entries_in_window": 60,
+    "entries_above_threshold": 23,
+    "mmd_24h_entries": 26,
+    "share_slow_pct": 38.3,
+    "threshold_seconds": 3600
+  },
+  "operators_total": 11,
+  "snapshot_sha256": "d72a7adb7821d7af9c0712b21cdb31caa545d07218cadc6e2936f2ef27509963",
+  "states": {
+    "qualified": 25,
+    "readonly": 6,
+    "retired": 3,
+    "usable": 55
+  },
+  "timeline": [
+    {
+      "entries": 3,
+      "hhi_operators": 5556,
+      "min_mmd": 86400,
+      "month": "2026-01",
+      "operator_names": [
+        "Cloudflare",
+        "TrustAsia"
+      ],
+      "operators": 2
+    },
+    {
+      "entries": 3,
+      "hhi_operators": 5556,
+      "min_mmd": 86400,
+      "month": "2026-02",
+      "operator_names": [
+        "Cloudflare",
+        "TrustAsia"
+      ],
+      "operators": 2
+    },
+    {
+      "entries": 3,
+      "hhi_operators": 5556,
+      "min_mmd": 86400,
+      "month": "2026-03",
+      "operator_names": [
+        "Cloudflare",
+        "TrustAsia"
+      ],
+      "operators": 2
+    },
+    {
+      "entries": 3,
+      "hhi_operators": 5556,
+      "min_mmd": 86400,
+      "month": "2026-04",
+      "operator_names": [
+        "Cloudflare",
+        "TrustAsia"
+      ],
+      "operators": 2
+    },
+    {
+      "entries": 3,
+      "hhi_operators": 5556,
+      "min_mmd": 86400,
+      "month": "2026-05",
+      "operator_names": [
+        "Cloudflare",
+        "TrustAsia"
+      ],
+      "operators": 2
+    },
+    {
+      "entries": 3,
+      "hhi_operators": 5556,
+      "min_mmd": 86400,
+      "month": "2026-06",
+      "operator_names": [
+        "Cloudflare",
+        "TrustAsia"
+      ],
+      "operators": 2
+    },
+    {
+      "entries": 21,
+      "hhi_operators": 1247,
+      "min_mmd": 60,
+      "month": "2026-07",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 10
+    },
+    {
+      "entries": 21,
+      "hhi_operators": 1247,
+      "min_mmd": 60,
+      "month": "2026-08",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 10
+    },
+    {
+      "entries": 21,
+      "hhi_operators": 1247,
+      "min_mmd": 60,
+      "month": "2026-09",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 10
+    },
+    {
+      "entries": 21,
+      "hhi_operators": 1247,
+      "min_mmd": 60,
+      "month": "2026-10",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 10
+    },
+    {
+      "entries": 21,
+      "hhi_operators": 1247,
+      "min_mmd": 60,
+      "month": "2026-11",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 10
+    },
+    {
+      "entries": 19,
+      "hhi_operators": 1413,
+      "min_mmd": 60,
+      "month": "2026-12",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "IPng Networks",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 9
+    },
+    {
+      "entries": 22,
+      "hhi_operators": 1157,
+      "min_mmd": 60,
+      "month": "2027-01",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 22,
+      "hhi_operators": 1157,
+      "min_mmd": 60,
+      "month": "2027-02",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 22,
+      "hhi_operators": 1157,
+      "min_mmd": 60,
+      "month": "2027-03",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 22,
+      "hhi_operators": 1157,
+      "min_mmd": 60,
+      "month": "2027-04",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 22,
+      "hhi_operators": 1157,
+      "min_mmd": 60,
+      "month": "2027-05",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 20,
+      "hhi_operators": 1300,
+      "min_mmd": 60,
+      "month": "2027-06",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 10
+    },
+    {
+      "entries": 20,
+      "hhi_operators": 1100,
+      "min_mmd": 60,
+      "month": "2027-07",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 20,
+      "hhi_operators": 1100,
+      "min_mmd": 60,
+      "month": "2027-08",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 20,
+      "hhi_operators": 1100,
+      "min_mmd": 60,
+      "month": "2027-09",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 20,
+      "hhi_operators": 1100,
+      "min_mmd": 60,
+      "month": "2027-10",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 20,
+      "hhi_operators": 1100,
+      "min_mmd": 60,
+      "month": "2027-11",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Let's Encrypt",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 11
+    },
+    {
+      "entries": 18,
+      "hhi_operators": 1235,
+      "min_mmd": 60,
+      "month": "2027-12",
+      "operator_names": [
+        "Cloudflare",
+        "DigiCert",
+        "Geomys",
+        "GoDaddy",
+        "Google",
+        "HARICA",
+        "IPng Networks",
+        "Microsec",
+        "Sectigo",
+        "TrustAsia"
+      ],
+      "operators": 10
+    }
+  ],
+  "window": {
+    "end": "2028-01",
+    "months": 24,
+    "start": "2026-01"
+  }
+}

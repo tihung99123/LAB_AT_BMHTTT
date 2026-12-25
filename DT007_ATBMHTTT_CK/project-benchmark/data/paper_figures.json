@@ -1,0 +1,45 @@
+{
+  "doi": "10.1093/cybsec/tyaf018",
+  "unit": "CA brands as coded by the authors. Counts transcribed from the supplied PDF, not a download of historical stores.",
+  "figure_5_page_7": {
+    "Apple": 71,
+    "Microsoft": 105,
+    "Mozilla": 63
+  },
+  "figure_11_page_13": {
+    "Microsoft": 38,
+    "Apple": 7,
+    "Mozilla": 2,
+    "Microsoft+Apple": 9,
+    "Microsoft+Mozilla": 6,
+    "Apple+Mozilla": 3,
+    "Microsoft+Apple+Mozilla": 52
+  },
+  "figure_3_page_6": {
+    "Chrome": 65.3,
+    "Edge": 13.2,
+    "Safari": 8.9
+  },
+  "figure_4_page_7": {
+    "Chrome": 66.7,
+    "Safari": 23.3
+  },
+  "page_12": {
+    "Google_traffic": [
+      48,
+      95
+    ],
+    "Firefox_page_loads": [
+      27,
+      79
+    ]
+  },
+  "participation": {
+    "p3_individuals": 564,
+    "p8_participants": 553,
+    "p8_organizations": 123,
+    "p8_minutes": 369,
+    "p3_ballot_method": "2012–2022",
+    "p12_ballot_results": "01/2014–07/2023"
+  }
+}

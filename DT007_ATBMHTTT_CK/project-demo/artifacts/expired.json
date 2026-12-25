@@ -1,0 +1,76 @@
+{
+  "certificate": {
+    "common_name": "expired.test",
+    "eku_server_auth": true,
+    "fingerprint_sha256": "a751bdf74a11d2980639d355d0dd96a5b2a20c8a1c01dfd42b073b47d2ea00ff",
+    "has_san_extension": true,
+    "is_ca": false,
+    "issuer": "CN=Lab Intermediate CA",
+    "key_size": 2048,
+    "key_type": "RSA",
+    "not_after": "2025-12-01T00:00:00Z",
+    "not_before": "2025-11-01T00:00:00Z",
+    "path_length": null,
+    "sans_dns": [
+      "expired.test"
+    ],
+    "sans_ip": [],
+    "sans_other": [],
+    "serial_hex": "6adc61f82ab8ac2cd23d2e4a4b8b10b242493f3f",
+    "signature_algorithm": "sha256WithRSAEncryption",
+    "signature_hash": "SHA256",
+    "subject": "CN=expired.test",
+    "validity_days": 30
+  },
+  "chain": {
+    "complete": true,
+    "nodes": [
+      {
+        "fingerprint_sha256": "a751bdf74a11d2980639d355d0dd96a5b2a20c8a1c01dfd42b073b47d2ea00ff",
+        "is_ca": false,
+        "subject": "CN=expired.test",
+        "trusted": false
+      },
+      {
+        "fingerprint_sha256": "45a78df049d932d98b9b59e1064870c41a4587007c1a2b99a1dbb82db51851ac",
+        "is_ca": true,
+        "subject": "CN=Lab Intermediate CA",
+        "trusted": false
+      },
+      {
+        "fingerprint_sha256": "380927f292d60b0d24c59db5375e2b0850062327c55759cd3d4cb443f48eb8d9",
+        "is_ca": true,
+        "subject": "CN=Lab Root CA",
+        "trusted": true
+      }
+    ],
+    "reason": "chạm trust anchor"
+  },
+  "evaluated_at": "2026-12-06T10:09:02Z",
+  "findings": [
+    {
+      "blocking": true,
+      "category": "validity",
+      "evidence": "not_after=2025-12-01T00:00:00Z, quá hạn 370.4 ngày",
+      "message": "Chứng thư đã hết hạn",
+      "remediation": "Cấp lại chứng thư",
+      "rule_id": "TIME-002",
+      "severity": "critical",
+      "source": "RFC 5280 §4.1.2.5"
+    }
+  ],
+  "hostname": "expired.test",
+  "input_error": "",
+  "policy_name": "strict-2026",
+  "policy_sha256": "dac7db93bcb9e43c25e34126e1e45bfb7f9a8cb3a584f8e8759c5e5ac82ee279",
+  "provenance": {},
+  "runtime_ms": 3.714,
+  "severity_counts": {
+    "critical": 1,
+    "high": 0,
+    "info": 0,
+    "low": 0,
+    "medium": 0
+  },
+  "verdict": "FAIL"
+}

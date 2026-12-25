@@ -1,0 +1,10 @@
+name: strict-2026
+# Profile tự định nghĩa của đồ án, KHÔNG phải hằng số chuẩn quốc tế.
+# Xem docs/17-nguon-chuan-ky-thuat.md: phải ghi rõ đây là lựa chọn profile.
+min_rsa_bits: 2048
+min_ec_bits: 256
+weak_hashes: [MD5, SHA-1, SHA1]
+max_validity_days: 398
+enforce_max_validity: true
+require_server_auth_eku: true
+leaf_must_not_be_ca: true

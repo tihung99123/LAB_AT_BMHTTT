@@ -1,0 +1,1061 @@
+﻿dataset,id,scenario,expect,rule,variant,verdict,rules,match
+original,broken_chain.pem,broken_chain.pem,FAIL,CHAIN-001,B0,PASS,,False
+original,broken_chain.pem,broken_chain.pem,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+original,broken_chain.pem,broken_chain.pem,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+original,broken_chain.pem,broken_chain.pem,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+original,broken_chain.pem,broken_chain.pem,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+original,expired.pem,expired.pem,FAIL,TIME-002,B0,PASS,,False
+original,expired.pem,expired.pem,FAIL,TIME-002,V1,FAIL,TIME-002,True
+original,expired.pem,expired.pem,FAIL,TIME-002,V2,FAIL,TIME-002,True
+original,expired.pem,expired.pem,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+original,expired.pem,expired.pem,FAIL,TIME-002,V3,FAIL,TIME-002,True
+original,leaf_is_ca.pem,leaf_is_ca.pem,FAIL,PROF-004,B0,PASS,,False
+original,leaf_is_ca.pem,leaf_is_ca.pem,FAIL,PROF-004,V1,FAIL,PROF-004 CHAIN-001,True
+original,leaf_is_ca.pem,leaf_is_ca.pem,FAIL,PROF-004,V2,FAIL,PROF-004 CHAIN-001,True
+original,leaf_is_ca.pem,leaf_is_ca.pem,FAIL,PROF-004,OPT,FAIL,PROF-004 CHAIN-001,True
+original,leaf_is_ca.pem,leaf_is_ca.pem,FAIL,PROF-004,V3,FAIL,PROF-004 CHAIN-001,True
+original,long_validity.pem,long_validity.pem,PASS,PROF-001,B0,PASS,,True
+original,long_validity.pem,long_validity.pem,PASS,PROF-001,V1,PASS,,True
+original,long_validity.pem,long_validity.pem,PASS,PROF-001,V2,PASS,PROF-001,True
+original,long_validity.pem,long_validity.pem,PASS,PROF-001,OPT,PASS,PROF-001,True
+original,long_validity.pem,long_validity.pem,PASS,PROF-001,V3,PASS,PROF-001,True
+original,malformed.pem,malformed.pem,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+original,malformed.pem,malformed.pem,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+original,malformed.pem,malformed.pem,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+original,malformed.pem,malformed.pem,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+original,malformed.pem,malformed.pem,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+original,missing_san.pem,missing_san.pem,FAIL,PROF-002,B0,PASS,,False
+original,missing_san.pem,missing_san.pem,FAIL,PROF-002,V1,FAIL,PROF-002,True
+original,missing_san.pem,missing_san.pem,FAIL,PROF-002,V2,FAIL,PROF-002,True
+original,missing_san.pem,missing_san.pem,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+original,missing_san.pem,missing_san.pem,FAIL,PROF-002,V3,FAIL,PROF-002,True
+original,non_ca_child.pem,non_ca_child.pem,FAIL,CHAIN-003,B0,PASS,,False
+original,non_ca_child.pem,non_ca_child.pem,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+original,non_ca_child.pem,non_ca_child.pem,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+original,non_ca_child.pem,non_ca_child.pem,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+original,non_ca_child.pem,non_ca_child.pem,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+original,not_yet_valid.pem,not_yet_valid.pem,FAIL,TIME-001,B0,PASS,,False
+original,not_yet_valid.pem,not_yet_valid.pem,FAIL,TIME-001,V1,FAIL,TIME-001,True
+original,not_yet_valid.pem,not_yet_valid.pem,FAIL,TIME-001,V2,FAIL,TIME-001,True
+original,not_yet_valid.pem,not_yet_valid.pem,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+original,not_yet_valid.pem,not_yet_valid.pem,FAIL,TIME-001,V3,FAIL,TIME-001,True
+original,pathlen_violation.pem,pathlen_violation.pem,FAIL,CHAIN-004,B0,PASS,,False
+original,pathlen_violation.pem,pathlen_violation.pem,FAIL,CHAIN-004,V1,FAIL,CHAIN-004,True
+original,pathlen_violation.pem,pathlen_violation.pem,FAIL,CHAIN-004,V2,FAIL,CHAIN-004,True
+original,pathlen_violation.pem,pathlen_violation.pem,FAIL,CHAIN-004,OPT,FAIL,CHAIN-004,True
+original,pathlen_violation.pem,pathlen_violation.pem,FAIL,CHAIN-004,V3,FAIL,CHAIN-004,True
+original,rsa_1024.pem,rsa_1024.pem,FAIL,ALG-002,B0,PASS,,False
+original,rsa_1024.pem,rsa_1024.pem,FAIL,ALG-002,V1,FAIL,ALG-002,True
+original,rsa_1024.pem,rsa_1024.pem,FAIL,ALG-002,V2,FAIL,ALG-002,True
+original,rsa_1024.pem,rsa_1024.pem,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+original,rsa_1024.pem,rsa_1024.pem,FAIL,ALG-002,V3,FAIL,ALG-002,True
+original,valid.pem,valid.pem,PASS,,B0,PASS,,True
+original,valid.pem,valid.pem,PASS,,V1,PASS,,True
+original,valid.pem,valid.pem,PASS,,V2,PASS,,True
+original,valid.pem,valid.pem,PASS,,OPT,PASS,,True
+original,valid.pem,valid.pem,PASS,,V3,PASS,,True
+original,wrong_hostname.pem,wrong_hostname.pem,FAIL,HOST-001,B0,PASS,,False
+original,wrong_hostname.pem,wrong_hostname.pem,FAIL,HOST-001,V1,FAIL,HOST-001,True
+original,wrong_hostname.pem,wrong_hostname.pem,FAIL,HOST-001,V2,FAIL,HOST-001,True
+original,wrong_hostname.pem,wrong_hostname.pem,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+original,wrong_hostname.pem,wrong_hostname.pem,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,rsa-01,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-01,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-01,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-01,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-01,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-02,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-02,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-02,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-02,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-02,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-03,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-03,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-03,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-03,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-03,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-04,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-04,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-04,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-04,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-04,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-05,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-05,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-05,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-05,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-05,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-06,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-06,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-06,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-06,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-06,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-07,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-07,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-07,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-07,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-07,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-08,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-08,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-08,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-08,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-08,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-09,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-09,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-09,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-09,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-09,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,rsa-10,RSA 2048 hợp lệ,PASS,,B0,PASS,,True
+extended,rsa-10,RSA 2048 hợp lệ,PASS,,V1,PASS,,True
+extended,rsa-10,RSA 2048 hợp lệ,PASS,,V2,PASS,,True
+extended,rsa-10,RSA 2048 hợp lệ,PASS,,OPT,PASS,,True
+extended,rsa-10,RSA 2048 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-01,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-01,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-01,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-01,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-01,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-02,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-02,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-02,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-02,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-02,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-03,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-03,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-03,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-03,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-03,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-04,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-04,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-04,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-04,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-04,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-05,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-05,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-05,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-05,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-05,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-06,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-06,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-06,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-06,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-06,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-07,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-07,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-07,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-07,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-07,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-08,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-08,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-08,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-08,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-08,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-09,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-09,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-09,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-09,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-09,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,ec-10,EC P-256 hợp lệ,PASS,,B0,PASS,,True
+extended,ec-10,EC P-256 hợp lệ,PASS,,V1,PASS,,True
+extended,ec-10,EC P-256 hợp lệ,PASS,,V2,PASS,,True
+extended,ec-10,EC P-256 hợp lệ,PASS,,OPT,PASS,,True
+extended,ec-10,EC P-256 hợp lệ,PASS,,V3,PASS,,True
+extended,wild-01,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-01,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-01,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-01,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-01,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-02,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-02,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-02,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-02,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-02,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-03,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-03,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-03,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-03,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-03,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-04,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-04,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-04,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-04,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-04,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-05,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-05,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-05,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-05,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-05,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-06,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-06,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-06,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-06,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-06,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-07,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-07,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-07,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-07,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-07,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-08,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-08,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-08,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-08,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-08,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-09,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-09,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-09,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-09,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-09,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,wild-10,Wildcard khớp một cấp,PASS,,B0,PASS,,True
+extended,wild-10,Wildcard khớp một cấp,PASS,,V1,PASS,,True
+extended,wild-10,Wildcard khớp một cấp,PASS,,V2,PASS,,True
+extended,wild-10,Wildcard khớp một cấp,PASS,,OPT,PASS,,True
+extended,wild-10,Wildcard khớp một cấp,PASS,,V3,PASS,,True
+extended,boundary-01,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-01,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-01,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-01,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-01,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-02,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-02,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-02,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-02,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-02,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-03,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-03,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-03,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-03,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-03,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-04,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-04,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-04,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-04,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-04,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-05,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-05,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-05,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-05,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-05,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-06,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-06,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-06,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-06,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-06,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-07,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-07,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-07,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-07,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-07,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-08,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-08,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-08,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-08,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-08,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-09,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-09,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-09,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-09,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-09,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,boundary-10,Đúng 398 ngày,PASS,,B0,PASS,,True
+extended,boundary-10,Đúng 398 ngày,PASS,,V1,PASS,,True
+extended,boundary-10,Đúng 398 ngày,PASS,,V2,PASS,,True
+extended,boundary-10,Đúng 398 ngày,PASS,,OPT,PASS,,True
+extended,boundary-10,Đúng 398 ngày,PASS,,V3,PASS,,True
+extended,long-01,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-01,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-01,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-01,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-01,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-02,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-02,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-02,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-02,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-02,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-03,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-03,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-03,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-03,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-03,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-04,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-04,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-04,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-04,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-04,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-05,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-05,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-05,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-05,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-05,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-06,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-06,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-06,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-06,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-06,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-07,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-07,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-07,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-07,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-07,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-08,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-08,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-08,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-08,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-08,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-09,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-09,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-09,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-09,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-09,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,long-10,Thời hạn 700 ngày,PASS,PROF-001,B0,PASS,,True
+extended,long-10,Thời hạn 700 ngày,PASS,PROF-001,V1,PASS,,True
+extended,long-10,Thời hạn 700 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,long-10,Thời hạn 700 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,long-10,Thời hạn 700 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-01,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-01,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-01,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-01,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-01,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-02,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-02,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-02,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-02,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-02,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-03,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-03,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-03,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-03,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-03,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-04,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-04,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-04,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-04,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-04,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-05,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-05,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-05,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-05,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-05,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-06,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-06,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-06,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-06,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-06,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-07,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-07,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-07,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-07,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-07,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-08,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-08,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-08,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-08,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-08,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-09,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-09,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-09,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-09,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-09,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,verylong-10,Thời hạn 900 ngày,PASS,PROF-001,B0,PASS,,True
+extended,verylong-10,Thời hạn 900 ngày,PASS,PROF-001,V1,PASS,,True
+extended,verylong-10,Thời hạn 900 ngày,PASS,PROF-001,V2,PASS,PROF-001,True
+extended,verylong-10,Thời hạn 900 ngày,PASS,PROF-001,OPT,PASS,PROF-001,True
+extended,verylong-10,Thời hạn 900 ngày,PASS,PROF-001,V3,PASS,PROF-001,True
+extended,eku-01,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-01,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-01,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-01,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-01,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-02,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-02,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-02,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-02,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-02,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-03,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-03,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-03,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-03,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-03,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-04,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-04,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-04,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-04,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-04,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-05,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-05,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-05,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-05,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-05,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-06,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-06,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-06,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-06,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-06,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-07,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-07,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-07,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-07,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-07,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-08,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-08,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-08,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-08,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-08,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-09,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-09,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-09,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-09,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-09,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,eku-10,Thiếu EKU serverAuth,PASS,PROF-003,B0,PASS,,True
+extended,eku-10,Thiếu EKU serverAuth,PASS,PROF-003,V1,PASS,,True
+extended,eku-10,Thiếu EKU serverAuth,PASS,PROF-003,V2,PASS,PROF-003,True
+extended,eku-10,Thiếu EKU serverAuth,PASS,PROF-003,OPT,PASS,PROF-003,True
+extended,eku-10,Thiếu EKU serverAuth,PASS,PROF-003,V3,PASS,PROF-003,True
+extended,expired-01,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-01,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-01,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-01,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-01,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-02,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-02,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-02,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-02,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-02,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-03,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-03,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-03,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-03,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-03,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-04,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-04,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-04,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-04,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-04,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-05,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-05,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-05,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-05,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-05,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-06,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-06,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-06,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-06,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-06,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-07,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-07,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-07,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-07,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-07,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-08,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-08,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-08,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-08,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-08,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-09,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-09,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-09,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-09,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-09,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,expired-10,Leaf hết hạn,FAIL,TIME-002,B0,PASS,,False
+extended,expired-10,Leaf hết hạn,FAIL,TIME-002,V1,FAIL,TIME-002,True
+extended,expired-10,Leaf hết hạn,FAIL,TIME-002,V2,FAIL,TIME-002,True
+extended,expired-10,Leaf hết hạn,FAIL,TIME-002,OPT,FAIL,TIME-002,True
+extended,expired-10,Leaf hết hạn,FAIL,TIME-002,V3,FAIL,TIME-002,True
+extended,future-01,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-01,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-01,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-01,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-01,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-02,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-02,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-02,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-02,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-02,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-03,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-03,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-03,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-03,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-03,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-04,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-04,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-04,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-04,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-04,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-05,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-05,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-05,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-05,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-05,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-06,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-06,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-06,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-06,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-06,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-07,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-07,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-07,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-07,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-07,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-08,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-08,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-08,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-08,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-08,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-09,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-09,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-09,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-09,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-09,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,future-10,Leaf chưa có hiệu lực,FAIL,TIME-001,B0,PASS,,False
+extended,future-10,Leaf chưa có hiệu lực,FAIL,TIME-001,V1,FAIL,TIME-001,True
+extended,future-10,Leaf chưa có hiệu lực,FAIL,TIME-001,V2,FAIL,TIME-001,True
+extended,future-10,Leaf chưa có hiệu lực,FAIL,TIME-001,OPT,FAIL,TIME-001,True
+extended,future-10,Leaf chưa có hiệu lực,FAIL,TIME-001,V3,FAIL,TIME-001,True
+extended,hostname-01,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-01,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-01,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-01,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-01,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-02,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-02,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-02,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-02,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-02,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-03,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-03,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-03,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-03,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-03,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-04,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-04,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-04,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-04,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-04,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-05,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-05,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-05,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-05,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-05,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-06,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-06,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-06,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-06,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-06,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-07,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-07,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-07,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-07,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-07,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-08,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-08,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-08,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-08,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-08,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-09,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-09,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-09,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-09,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-09,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,hostname-10,Tên máy chủ không khớp,FAIL,HOST-001,B0,PASS,,False
+extended,hostname-10,Tên máy chủ không khớp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,hostname-10,Tên máy chủ không khớp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,hostname-10,Tên máy chủ không khớp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,hostname-10,Tên máy chủ không khớp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-01,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-01,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-01,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-01,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-01,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-02,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-02,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-02,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-02,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-02,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-03,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-03,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-03,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-03,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-03,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-04,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-04,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-04,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-04,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-04,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-05,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-05,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-05,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-05,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-05,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-06,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-06,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-06,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-06,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-06,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-07,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-07,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-07,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-07,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-07,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-08,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-08,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-08,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-08,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-08,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-09,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-09,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-09,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-09,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-09,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,deep-10,Wildcard vượt một cấp,FAIL,HOST-001,B0,PASS,,False
+extended,deep-10,Wildcard vượt một cấp,FAIL,HOST-001,V1,FAIL,HOST-001,True
+extended,deep-10,Wildcard vượt một cấp,FAIL,HOST-001,V2,FAIL,HOST-001,True
+extended,deep-10,Wildcard vượt một cấp,FAIL,HOST-001,OPT,FAIL,HOST-001,True
+extended,deep-10,Wildcard vượt một cấp,FAIL,HOST-001,V3,FAIL,HOST-001,True
+extended,nosan-01,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-01,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-01,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-01,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-01,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-02,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-02,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-02,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-02,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-02,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-03,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-03,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-03,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-03,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-03,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-04,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-04,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-04,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-04,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-04,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-05,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-05,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-05,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-05,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-05,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-06,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-06,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-06,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-06,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-06,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-07,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-07,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-07,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-07,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-07,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-08,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-08,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-08,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-08,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-08,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-09,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-09,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-09,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-09,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-09,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,nosan-10,Thiếu SAN,FAIL,PROF-002,B0,PASS,,False
+extended,nosan-10,Thiếu SAN,FAIL,PROF-002,V1,FAIL,PROF-002,True
+extended,nosan-10,Thiếu SAN,FAIL,PROF-002,V2,FAIL,PROF-002,True
+extended,nosan-10,Thiếu SAN,FAIL,PROF-002,OPT,FAIL,PROF-002,True
+extended,nosan-10,Thiếu SAN,FAIL,PROF-002,V3,FAIL,PROF-002,True
+extended,weak-01,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-01,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-01,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-01,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-01,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-02,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-02,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-02,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-02,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-02,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-03,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-03,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-03,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-03,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-03,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-04,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-04,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-04,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-04,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-04,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-05,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-05,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-05,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-05,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-05,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-06,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-06,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-06,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-06,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-06,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-07,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-07,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-07,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-07,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-07,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-08,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-08,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-08,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-08,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-08,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-09,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-09,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-09,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-09,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-09,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,weak-10,Khóa RSA 1024 bit,FAIL,ALG-002,B0,PASS,,False
+extended,weak-10,Khóa RSA 1024 bit,FAIL,ALG-002,V1,FAIL,ALG-002,True
+extended,weak-10,Khóa RSA 1024 bit,FAIL,ALG-002,V2,FAIL,ALG-002,True
+extended,weak-10,Khóa RSA 1024 bit,FAIL,ALG-002,OPT,FAIL,ALG-002,True
+extended,weak-10,Khóa RSA 1024 bit,FAIL,ALG-002,V3,FAIL,ALG-002,True
+extended,nonca-01,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-01,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-01,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-01,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-01,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-02,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-02,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-02,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-02,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-02,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-03,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-03,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-03,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-03,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-03,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-04,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-04,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-04,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-04,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-04,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-05,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-05,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-05,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-05,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-05,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-06,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-06,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-06,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-06,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-06,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-07,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-07,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-07,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-07,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-07,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-08,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-08,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-08,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-08,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-08,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-09,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-09,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-09,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-09,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-09,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nonca-10,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,B0,PASS,,False
+extended,nonca-10,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V1,FAIL,CHAIN-003,True
+extended,nonca-10,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V2,FAIL,CHAIN-003,True
+extended,nonca-10,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,OPT,FAIL,CHAIN-003,True
+extended,nonca-10,Issuer thiếu CA=TRUE,FAIL,CHAIN-003,V3,FAIL,CHAIN-003,True
+extended,nointer-01,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-01,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-01,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-01,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-01,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-02,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-02,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-02,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-02,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-02,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-03,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-03,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-03,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-03,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-03,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-04,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-04,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-04,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-04,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-04,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-05,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-05,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-05,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-05,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-05,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-06,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-06,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-06,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-06,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-06,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-07,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-07,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-07,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-07,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-07,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-08,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-08,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-08,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-08,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-08,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-09,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-09,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-09,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-09,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-09,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,nointer-10,Thiếu CA trung gian,FAIL,CHAIN-001,B0,PASS,,False
+extended,nointer-10,Thiếu CA trung gian,FAIL,CHAIN-001,V1,FAIL,CHAIN-001,True
+extended,nointer-10,Thiếu CA trung gian,FAIL,CHAIN-001,V2,FAIL,CHAIN-001,True
+extended,nointer-10,Thiếu CA trung gian,FAIL,CHAIN-001,OPT,FAIL,CHAIN-001,True
+extended,nointer-10,Thiếu CA trung gian,FAIL,CHAIN-001,V3,FAIL,CHAIN-001,True
+extended,signature-01,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-01,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-01,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-01,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-01,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-02,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-02,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-02,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-02,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-02,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-03,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-03,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-03,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-03,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-03,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-04,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-04,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-04,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-04,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-04,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-05,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-05,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-05,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-05,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-05,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-06,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-06,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-06,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-06,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-06,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-07,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-07,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-07,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-07,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-07,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-08,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-08,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-08,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-08,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-08,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-09,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-09,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-09,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-09,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-09,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,signature-10,Sai chữ ký của leaf,FAIL,CHAIN-002,B0,PASS,,False
+extended,signature-10,Sai chữ ký của leaf,FAIL,CHAIN-002,V1,FAIL,CHAIN-002,True
+extended,signature-10,Sai chữ ký của leaf,FAIL,CHAIN-002,V2,FAIL,CHAIN-002,True
+extended,signature-10,Sai chữ ký của leaf,FAIL,CHAIN-002,OPT,FAIL,CHAIN-002,True
+extended,signature-10,Sai chữ ký của leaf,FAIL,CHAIN-002,V3,FAIL,CHAIN-002,True
+extended,noanchor-01,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-01,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-01,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-01,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-01,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-02,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-02,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-02,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-02,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-02,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-03,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-03,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-03,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-03,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-03,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-04,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-04,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-04,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-04,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-04,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-05,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-05,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-05,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-05,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-05,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-06,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-06,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-06,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-06,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-06,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-07,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-07,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-07,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-07,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-07,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-08,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-08,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-08,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-08,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-08,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-09,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-09,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-09,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-09,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-09,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,noanchor-10,Thiếu điểm tin cậy,FAIL,CHAIN-000,B0,PASS,,False
+extended,noanchor-10,Thiếu điểm tin cậy,FAIL,CHAIN-000,V1,FAIL,CHAIN-000,True
+extended,noanchor-10,Thiếu điểm tin cậy,FAIL,CHAIN-000,V2,FAIL,CHAIN-000,True
+extended,noanchor-10,Thiếu điểm tin cậy,FAIL,CHAIN-000,OPT,FAIL,CHAIN-000,True
+extended,noanchor-10,Thiếu điểm tin cậy,FAIL,CHAIN-000,V3,FAIL,CHAIN-000,True
+extended,expiredca-01,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-01,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-01,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-01,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-01,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-02,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-02,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-02,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-02,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-02,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-03,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-03,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-03,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-03,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-03,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-04,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-04,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-04,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-04,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-04,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-05,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-05,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-05,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-05,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-05,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-06,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-06,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-06,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-06,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-06,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-07,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-07,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-07,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-07,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-07,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-08,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-08,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-08,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-08,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-08,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-09,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-09,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-09,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-09,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-09,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,expiredca-10,CA trung gian hết hạn,FAIL,CHAIN-006,B0,PASS,,False
+extended,expiredca-10,CA trung gian hết hạn,FAIL,CHAIN-006,V1,PASS,,False
+extended,expiredca-10,CA trung gian hết hạn,FAIL,CHAIN-006,V2,PASS,,False
+extended,expiredca-10,CA trung gian hết hạn,FAIL,CHAIN-006,OPT,PASS,,False
+extended,expiredca-10,CA trung gian hết hạn,FAIL,CHAIN-006,V3,FAIL,CHAIN-006,True
+extended,futureca-01,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-01,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-01,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-01,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-01,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-02,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-02,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-02,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-02,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-02,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-03,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-03,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-03,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-03,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-03,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-04,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-04,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-04,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-04,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-04,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-05,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-05,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-05,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-05,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-05,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-06,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-06,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-06,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-06,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-06,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-07,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-07,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-07,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-07,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-07,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-08,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-08,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-08,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-08,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-08,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-09,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-09,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-09,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-09,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-09,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,futureca-10,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,B0,PASS,,False
+extended,futureca-10,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V1,PASS,,False
+extended,futureca-10,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V2,PASS,,False
+extended,futureca-10,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,OPT,PASS,,False
+extended,futureca-10,CA trung gian chưa có hiệu lực,FAIL,CHAIN-007,V3,FAIL,CHAIN-007,True
+extended,parse-01,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-01,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-01,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-01,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-01,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-02,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-02,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-02,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-02,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-02,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-03,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-03,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-03,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-03,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-03,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-04,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-04,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-04,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-04,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-04,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-05,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-05,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-05,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-05,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-05,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-06,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-06,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-06,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-06,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-06,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-07,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-07,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-07,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-07,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-07,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-08,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-08,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-08,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-08,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-08,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-09,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-09,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-09,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-09,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-09,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True
+extended,parse-10,Đầu vào hỏng,ERROR,INPUT-001,B0,ERROR,INPUT-001,True
+extended,parse-10,Đầu vào hỏng,ERROR,INPUT-001,V1,ERROR,INPUT-001,True
+extended,parse-10,Đầu vào hỏng,ERROR,INPUT-001,V2,ERROR,INPUT-001,True
+extended,parse-10,Đầu vào hỏng,ERROR,INPUT-001,OPT,ERROR,INPUT-001,True
+extended,parse-10,Đầu vào hỏng,ERROR,INPUT-001,V3,ERROR,INPUT-001,True

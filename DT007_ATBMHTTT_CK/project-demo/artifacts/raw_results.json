@@ -1,0 +1,1112 @@
+[
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "broken_chain.pem",
+    "rules": [],
+    "runtime_ms": 0.759,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "expired.pem",
+    "rules": [],
+    "runtime_ms": 0.164,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [],
+    "runtime_ms": 0.143,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "long_validity.pem",
+    "rules": [],
+    "runtime_ms": 0.119,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.02,
+    "variant": "B0",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "missing_san.pem",
+    "rules": [],
+    "runtime_ms": 0.15,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "non_ca_child.pem",
+    "rules": [],
+    "runtime_ms": 0.115,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "not_yet_valid.pem",
+    "rules": [],
+    "runtime_ms": 0.101,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "pathlen_violation.pem",
+    "rules": [],
+    "runtime_ms": 0.103,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "rsa_1024.pem",
+    "rules": [],
+    "runtime_ms": 0.097,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.099,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "wrong_hostname.pem",
+    "rules": [],
+    "runtime_ms": 0.097,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "broken_chain.pem",
+    "rules": [
+      "CHAIN-001"
+    ],
+    "runtime_ms": 3.087,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "expired.pem",
+    "rules": [
+      "TIME-002"
+    ],
+    "runtime_ms": 1.775,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 2,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [
+      "PROF-004",
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.752,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "long_validity.pem",
+    "rules": [],
+    "runtime_ms": 0.962,
+    "variant": "V1",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.263,
+    "variant": "V1",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "missing_san.pem",
+    "rules": [
+      "PROF-002"
+    ],
+    "runtime_ms": 0.707,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "non_ca_child.pem",
+    "rules": [
+      "CHAIN-003"
+    ],
+    "runtime_ms": 0.671,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "not_yet_valid.pem",
+    "rules": [
+      "TIME-001"
+    ],
+    "runtime_ms": 0.7,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "pathlen_violation.pem",
+    "rules": [
+      "CHAIN-004"
+    ],
+    "runtime_ms": 0.751,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "rsa_1024.pem",
+    "rules": [
+      "ALG-002"
+    ],
+    "runtime_ms": 0.653,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.63,
+    "variant": "V1",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "wrong_hostname.pem",
+    "rules": [
+      "HOST-001"
+    ],
+    "runtime_ms": 0.957,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "broken_chain.pem",
+    "rules": [
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.542,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "expired.pem",
+    "rules": [
+      "TIME-002"
+    ],
+    "runtime_ms": 0.778,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 2,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [
+      "PROF-004",
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.429,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 1,
+    "fixture": "long_validity.pem",
+    "rules": [
+      "PROF-001"
+    ],
+    "runtime_ms": 0.681,
+    "variant": "V2",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.26,
+    "variant": "V2",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "missing_san.pem",
+    "rules": [
+      "PROF-002"
+    ],
+    "runtime_ms": 0.744,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "non_ca_child.pem",
+    "rules": [
+      "CHAIN-003"
+    ],
+    "runtime_ms": 0.604,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "not_yet_valid.pem",
+    "rules": [
+      "TIME-001"
+    ],
+    "runtime_ms": 0.631,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "pathlen_violation.pem",
+    "rules": [
+      "CHAIN-004"
+    ],
+    "runtime_ms": 0.683,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "rsa_1024.pem",
+    "rules": [
+      "ALG-002"
+    ],
+    "runtime_ms": 0.636,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.601,
+    "variant": "V2",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "wrong_hostname.pem",
+    "rules": [
+      "HOST-001"
+    ],
+    "runtime_ms": 0.663,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "broken_chain.pem",
+    "rules": [],
+    "runtime_ms": 0.127,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "expired.pem",
+    "rules": [],
+    "runtime_ms": 0.102,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [],
+    "runtime_ms": 0.105,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "long_validity.pem",
+    "rules": [],
+    "runtime_ms": 0.097,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.015,
+    "variant": "B0",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "missing_san.pem",
+    "rules": [],
+    "runtime_ms": 0.103,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "non_ca_child.pem",
+    "rules": [],
+    "runtime_ms": 0.099,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "not_yet_valid.pem",
+    "rules": [],
+    "runtime_ms": 0.096,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "pathlen_violation.pem",
+    "rules": [],
+    "runtime_ms": 0.096,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "rsa_1024.pem",
+    "rules": [],
+    "runtime_ms": 0.106,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.1,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "wrong_hostname.pem",
+    "rules": [],
+    "runtime_ms": 0.094,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "broken_chain.pem",
+    "rules": [
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.425,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "expired.pem",
+    "rules": [
+      "TIME-002"
+    ],
+    "runtime_ms": 0.625,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 2,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [
+      "PROF-004",
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.43,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "long_validity.pem",
+    "rules": [],
+    "runtime_ms": 0.768,
+    "variant": "V1",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.209,
+    "variant": "V1",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "missing_san.pem",
+    "rules": [
+      "PROF-002"
+    ],
+    "runtime_ms": 0.601,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "non_ca_child.pem",
+    "rules": [
+      "CHAIN-003"
+    ],
+    "runtime_ms": 0.522,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "not_yet_valid.pem",
+    "rules": [
+      "TIME-001"
+    ],
+    "runtime_ms": 0.603,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "pathlen_violation.pem",
+    "rules": [
+      "CHAIN-004"
+    ],
+    "runtime_ms": 0.64,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "rsa_1024.pem",
+    "rules": [
+      "ALG-002"
+    ],
+    "runtime_ms": 0.586,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.57,
+    "variant": "V1",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "wrong_hostname.pem",
+    "rules": [
+      "HOST-001"
+    ],
+    "runtime_ms": 0.649,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "broken_chain.pem",
+    "rules": [
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.436,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "expired.pem",
+    "rules": [
+      "TIME-002"
+    ],
+    "runtime_ms": 0.617,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 2,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [
+      "PROF-004",
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.512,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 1,
+    "fixture": "long_validity.pem",
+    "rules": [
+      "PROF-001"
+    ],
+    "runtime_ms": 0.674,
+    "variant": "V2",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.181,
+    "variant": "V2",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "missing_san.pem",
+    "rules": [
+      "PROF-002"
+    ],
+    "runtime_ms": 0.582,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "non_ca_child.pem",
+    "rules": [
+      "CHAIN-003"
+    ],
+    "runtime_ms": 0.546,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "not_yet_valid.pem",
+    "rules": [
+      "TIME-001"
+    ],
+    "runtime_ms": 0.681,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "pathlen_violation.pem",
+    "rules": [
+      "CHAIN-004"
+    ],
+    "runtime_ms": 0.68,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "rsa_1024.pem",
+    "rules": [
+      "ALG-002"
+    ],
+    "runtime_ms": 0.695,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.617,
+    "variant": "V2",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "wrong_hostname.pem",
+    "rules": [
+      "HOST-001"
+    ],
+    "runtime_ms": 0.621,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "broken_chain.pem",
+    "rules": [],
+    "runtime_ms": 0.21,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "expired.pem",
+    "rules": [],
+    "runtime_ms": 0.131,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [],
+    "runtime_ms": 0.114,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "long_validity.pem",
+    "rules": [],
+    "runtime_ms": 0.103,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.015,
+    "variant": "B0",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "missing_san.pem",
+    "rules": [],
+    "runtime_ms": 0.125,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "non_ca_child.pem",
+    "rules": [],
+    "runtime_ms": 0.15,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "not_yet_valid.pem",
+    "rules": [],
+    "runtime_ms": 0.121,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "pathlen_violation.pem",
+    "rules": [],
+    "runtime_ms": 0.122,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "rsa_1024.pem",
+    "rules": [],
+    "runtime_ms": 0.097,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.098,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 0,
+    "fixture": "wrong_hostname.pem",
+    "rules": [],
+    "runtime_ms": 0.092,
+    "variant": "B0",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "broken_chain.pem",
+    "rules": [
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.506,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "expired.pem",
+    "rules": [
+      "TIME-002"
+    ],
+    "runtime_ms": 0.633,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 2,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [
+      "PROF-004",
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.453,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "long_validity.pem",
+    "rules": [],
+    "runtime_ms": 0.592,
+    "variant": "V1",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.196,
+    "variant": "V1",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "missing_san.pem",
+    "rules": [
+      "PROF-002"
+    ],
+    "runtime_ms": 0.646,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "non_ca_child.pem",
+    "rules": [
+      "CHAIN-003"
+    ],
+    "runtime_ms": 0.592,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "not_yet_valid.pem",
+    "rules": [
+      "TIME-001"
+    ],
+    "runtime_ms": 0.675,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "pathlen_violation.pem",
+    "rules": [
+      "CHAIN-004"
+    ],
+    "runtime_ms": 0.641,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "rsa_1024.pem",
+    "rules": [
+      "ALG-002"
+    ],
+    "runtime_ms": 0.615,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.599,
+    "variant": "V1",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "wrong_hostname.pem",
+    "rules": [
+      "HOST-001"
+    ],
+    "runtime_ms": 0.616,
+    "variant": "V1",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "broken_chain.pem",
+    "rules": [
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.478,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "expired.pem",
+    "rules": [
+      "TIME-002"
+    ],
+    "runtime_ms": 0.626,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 2,
+    "fixture": "leaf_is_ca.pem",
+    "rules": [
+      "PROF-004",
+      "CHAIN-001"
+    ],
+    "runtime_ms": 0.487,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 1,
+    "fixture": "long_validity.pem",
+    "rules": [
+      "PROF-001"
+    ],
+    "runtime_ms": 0.624,
+    "variant": "V2",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "ERROR",
+    "findings_count": 1,
+    "fixture": "malformed.pem",
+    "rules": [
+      "INPUT-001"
+    ],
+    "runtime_ms": 0.184,
+    "variant": "V2",
+    "verdict": "ERROR"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "missing_san.pem",
+    "rules": [
+      "PROF-002"
+    ],
+    "runtime_ms": 0.582,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "non_ca_child.pem",
+    "rules": [
+      "CHAIN-003"
+    ],
+    "runtime_ms": 0.539,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "not_yet_valid.pem",
+    "rules": [
+      "TIME-001"
+    ],
+    "runtime_ms": 0.599,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "pathlen_violation.pem",
+    "rules": [
+      "CHAIN-004"
+    ],
+    "runtime_ms": 0.594,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "rsa_1024.pem",
+    "rules": [
+      "ALG-002"
+    ],
+    "runtime_ms": 0.592,
+    "variant": "V2",
+    "verdict": "FAIL"
+  },
+  {
+    "expected": "PASS",
+    "findings_count": 0,
+    "fixture": "valid.pem",
+    "rules": [],
+    "runtime_ms": 0.601,
+    "variant": "V2",
+    "verdict": "PASS"
+  },
+  {
+    "expected": "FAIL",
+    "findings_count": 1,
+    "fixture": "wrong_hostname.pem",
+    "rules": [
+      "HOST-001"
+    ],
+    "runtime_ms": 0.599,
+    "variant": "V2",
+    "verdict": "FAIL"
+  }
+]
